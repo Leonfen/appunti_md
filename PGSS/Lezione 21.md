@@ -1,0 +1,170 @@
+# Gestione operativi nei servizi sanitari
+![[Pasted image 20250129110120.png]]
+Uno degli aspetti centrali della gestione operativa in ambito sanitario è l'organizzazione efficace dei processi e delle risorse. Questo tema è complesso e viene trattato in vari livelli, utilizzando tecniche di risoluzione che attingono da settori scientifici come la genetica per sviluppare nuovi metodi di ottimizzazione e risoluzione. In questo contesto, esploreremo un approccio alla pianificazione e gestione operativa, focalizzandoci sull'ambito sanitario e, in particolare, sulla gestione del blocco operatorio.
+## Pianificazione e gestione del pensiero operativo
+La pianificazione e gestione delle risorse operative rappresenta una delle sfide più intricate nell'amministrazione di un ospedale, specialmente per quanto riguarda le attività nei blocchi operatori. Organizzare adeguatamente tutte le attività legate a una sala operatoria è essenziale per il buon funzionamento di un reparto chirurgico. La direzione sanitaria deve assicurare che tutte le operazioni, dalla pianificazione alla gestione dell'uso delle sale operatorie, siano eseguite in modo coordinato per garantire efficienza e sicurezza.
+## Approccio metodologico e articolazione del problema
+Il tema della pianificazione e gestione dei servizi sanitari viene affrontato su tre livelli principali: strategico, tattico e operativo. In questo studio, ci concentreremo principalmente sui livelli tattico e operativo. Dopo aver condotto un'analisi dettagliata del problema, proporremo una formulazione del problema come modello di ottimizzazione multiobiettivo, ovvero un modello che non si limita a una singola funzione obiettivo, ma ne considera più di una. Questo approccio permette di bilanciare diversi obiettivi, come l'ottimizzazione del tempo e delle risorse.
+## Tecniche di risoluzione e algoritmi genetici
+Per risolvere questi problemi complessi, verrà utilizzato un metodo basato sugli algoritmi genetici, una tecnica computazionale ispirata alla genetica che risulta particolarmente efficace nei problemi di ottimizzazione multiobiettivo. Effettueremo degli esperimenti computazionali e presenteremo le conclusioni ottenute. Questa metodologia, sviluppata e applicata in diversi ambiti, si rivela adatta anche per il contesto sanitario e sarà applicata alla gestione del blocco operatorio.
+### Attori e risorse fondamentali
+![[Pasted image 20250129110627.png]]
+All'interno dello scenario operativo, gli attori principali sono:
+- **Team chirurgici**: ogni specialità chirurgica (chirurgia generale, cardiochirurgia, chirurgia toracica, ecc.) ha a disposizione uno o più team guidati da chirurghi responsabili. Ogni team è composto da un chirurgo e dal personale di supporto necessario per eseguire specifici interventi.
+- **Pazienti**: ogni intervento chirurgico è associato a un paziente, quindi si parlerà in modo intercambiabile di "intervento" e "paziente".
+Le risorse principali comprendono:
+- **Infrastrutture chirurgiche**: le strutture necessarie per condurre interventi, come sale operatorie e posti letto post-operatori. La disponibilità di posti letto è particolarmente importante per garantire il recupero post-chirurgico e gestire adeguatamente le condizioni dei pazienti.
+- **Tempo di utilizzo delle sale operatorie**: la risorsa chiave per la pianificazione è il tempo di utilizzo delle sale operatorie. Non ci riferiremo alla singola sala, bensì alla disponibilità complessiva delle sale e alla gestione del tempo per ottimizzare gli interventi.
+### Layout e organizzazione delle sale operatorie
+![[Pasted image 20250129110916.png]]
+Un tipico layout di un blocco operatorio può includere diverse sale operatorie disposte in modo strategico per ottimizzare i flussi di lavoro e ridurre i tempi di attesa e transito tra i reparti. Per semplificare il modello, assumeremo che tutte le sale operatorie abbiano funzionalità equivalenti, consentendo di pianificare e distribuire gli interventi in modo più flessibile tra le sale disponibili.
+Questa visione integrata della gestione operativa delle sale operatorie permette di affrontare le problematiche organizzative in modo strutturato e orientato all’efficienza, con l’obiettivo di ottimizzare sia le risorse umane che quelle fisiche, garantendo al contempo la sicurezza e la qualità del servizio ai pazienti.
+#### Caratteristiche tecniche e funzionali delle sale operatorie
+Ogni sala operatoria in un ospedale può essere dotata di specifiche tecniche e funzionali differenti. Alcune sale sono attrezzate con tecnologie avanzate, come il robot Da Vinci per la chirurgia robotica o il neuro-navigatore per interventi neurochirurgici. Altre sale possono essere configurate per interventi di chirurgia tradizionale. Oltre a queste sale, vi sono anche spazi dedicati alla gestione dell'anestesia e della fase di risveglio post-operatorio, così come aree riservate al personale e alle attività chirurgiche di supporto.
+### Livelli decisionali nella pianificazione e gestione del blocco operatorio
+![[Pasted image 20250129111309.png]]
+La gestione del blocco operatorio viene affrontata attraverso tre principali livelli decisionali: strategico, tattico e operativo.
+#### Livello strategico: assegnazione del tempo per specialità chirurgica
+A livello strategico, la direzione sanitaria dell’ospedale determina la suddivisione del tempo complessivo a disposizione delle sale operatorie tra le diverse specialità chirurgiche, come ortopedia, cardiologia e neurochirurgia. Questa distribuzione temporale viene decisa solitamente su un orizzonte di uno o due anni e si basa su un'analisi storica della produttività delle singole specialità: quanti interventi sono stati effettuati in passato, quale è la domanda attesa per il futuro e altri fattori legati alla specificità della specialità.
+In altre parole, la “torta” del tempo disponibile nelle sale operatorie viene suddivisa secondo queste valutazioni, e una fetta specifica di tempo viene destinata a ciascuna specialità in base alle necessità previste.
+#### Livello tattico: master surgical schedule
+![[Pasted image 20250129111557.png]]
+Una volta definito il tempo complessivo assegnato a ogni specialità a livello strategico, si passa alla fase tattica, dove viene costruito il **Master Surgical Schedule**. Questo calendario di programmazione stabilisce i blocchi temporali giornalieri di utilizzo delle sale operatorie per ciascuna specialità. In collaborazione con i reparti chirurgici, la direzione sanitaria identifica i periodi temporali durante i quali ogni specialità può disporre delle sale, in modo da ottimizzare l’uso delle risorse.
+Per esempio, alla cardiologia può essere assegnato un blocco temporale il lunedì dalle 8:00 alle 15:00 e il martedì dalle 14:00 alle 19:00, mentre altre specialità come neurochirurgia o ortopedia avranno altre fasce orarie. Questa pianificazione tattica rimane generalmente stabile per sei mesi o un anno, con eventuali aggiustamenti basati su nuove esigenze.
+#### Livello operativo: schedulazione degli interventi
+![[Pasted image 20250129112101.png]]
+A livello operativo, ovvero su base giornaliera o settimanale, si procede alla schedulazione specifica degli interventi all'interno dei blocchi temporali assegnati. In questa fase, il personale inserisce gli interventi programmati nei periodi riservati alla propria specialità. Se, per esempio, ortopedia ha a disposizione un blocco temporale il lunedì, verranno inseriti gli interventi di ortopedia per quel giorno e quella fascia oraria.
+Questo processo prevede che ogni specialità abbia una propria lista d’attesa di interventi, con pazienti in attesa di interventi di neurochirurgia, cardiologia, chirurgia toracica e così via. La gestione delle liste d'attesa e la programmazione giornaliera permettono di mantenere l’efficienza del blocco operatorio, assicurando un flusso regolare e organizzato di interventi.
+#### Schedulazione delle liste d'attesa per interventi elettivi
+Nella gestione delle liste d'attesa degli interventi, vengono programmati gli interventi elettivi, cioè quelli pianificabili con anticipo, in cui il paziente è informato della data d'intervento con largo preavviso. Si tratta di interventi programmabili, a differenza degli interventi di emergenza che devono essere effettuati immediatamente per ragioni cliniche urgenti. La pianificazione riguarda quindi solo interventi elettivi, mentre le situazioni d'emergenza vengono generalmente gestite riservando risorse specifiche e mantenendo una certa flessibilità nelle sale operatorie. Ad esempio, interventi elettivi a bassa priorità possono essere rimandati se sopraggiunge un’emergenza.
+#### Gerarchia dei livelli decisionali nella pianificazione operativa
+Nel processo di pianificazione delle risorse operatorie, i tre livelli decisionali (strategico, tattico e operativo) vengono affrontati in modo sequenziale e gerarchico:
+1. **Livello strategico**: Definisce la suddivisione complessiva del tempo a disposizione delle sale operatorie tra le specialità chirurgiche.
+2. **Livello tattico**: Basandosi sulle decisioni strategiche, costruisce il "Master Surgical Schedule", ovvero l’assegnazione dei blocchi temporali settimanali per ciascuna specialità.
+3. **Livello operativo**: Sulla base dei blocchi assegnati a livello tattico, vengono programmati gli interventi specifici per ogni giorno.
+#### Approccio integrato: soluzione simultanea dei livelli tattico ed operativo
+In questo approccio innovativo, i livelli tattico e operativo vengono risolti contestualmente, in un unico modello che integra la definizione dei blocchi temporali con la schedulazione degli interventi. Questo significa che non solo vengono assegnati i blocchi temporali alle specialità chirurgiche, ma anche riempiti con interventi specifici in un’unica fase.
+### Livello tattico: master surgical schedule
+A livello tattico, si assegnano i blocchi temporali alle specialità chirurgiche, una fase nota come "Master Surgical Schedule". Questa procedura consiste nel “colorare” i blocchi temporali del calendario per associarli a ogni specialità. Ad esempio, l’ortopedia potrebbe ricevere il blocco del lunedì mattina, il martedì pomeriggio e il venerdì mattina, garantendo così una distribuzione strutturata dei tempi tra le varie specialità.
+Una volta definiti questi blocchi, si passa al livello operativo per assegnare gli interventi specifici all'interno di ciascun blocco. La parte tattica, dunque, riguarda la distribuzione dei blocchi, mentre il livello operativo si occupa del loro riempimento con gli interventi in lista d'attesa per ogni specialità.
+### Livello operativo: assegnazione degli interventi nei blocchi temporali
+Nel livello operativo, si prendono gli interventi della lista d’attesa della specialità chirurgica e si inseriscono nei blocchi temporali definiti dal livello tattico. Ad esempio, una volta assegnati all’ortopedia i blocchi di lunedì, martedì e venerdì, questi vengono riempiti con interventi specifici di ortopedia presenti nella lista d’attesa.
+Questa suddivisione evita conflitti gestionali e permette una programmazione efficace e ordinata degli interventi. Per facilitare la gestione, ogni blocco temporale viene assegnato a un singolo team chirurgico, così da evitare sovrapposizioni e complessità logistiche, come il sovraffollamento di team diversi nello stesso blocco temporale.
+### Risorse e disponibilità operative: approccio organizzato
+![[Pasted image 20250129112718.png]]
+Nell'assegnazione dei blocchi temporali, si tiene conto delle risorse a disposizione, ovvero il numero di sale operatorie disponibili e il personale coinvolto per ciascuna specialità. L’obiettivo è assicurare che ciascun blocco sia associato a un team chirurgico che potrà eseguire tutti gli interventi programmati in quel lasso di tempo. In questo modo, il sistema mantiene un equilibrio tra disponibilità delle risorse e domanda di interventi, garantendo un utilizzo efficiente delle sale operatorie e una gestione ottimizzata delle liste d’attesa.
+#### Schedulazione dei team chirurgici nei blocchi temporali
+![[Pasted image 20250129112752.png]]
+Nella pratica operativa dei reparti chirurgici, la gestione dei team all'interno dei blocchi temporali aumenta la complessità della programmazione. Ad esempio, se il blocco del lunedì mattina è assegnato all’ortopedia, ciò significa che uno specifico team opererà in quel periodo. Ogni specialità ha inoltre una propria lista d’attesa, che rappresenta una delle variabili di input per la pianificazione dei blocchi temporali.
+#### Criteri per l'assegnazione dei blocchi temporali
+![[Pasted image 20250129112914.png]]
+I blocchi temporali vengono “colorati” per le diverse specialità chirurgiche seguendo criteri che bilanciano il carico di lavoro tra specialità. Un altro aspetto importante nella pianificazione è l’efficienza complessiva e il controllo dei costi del personale. In teoria, un aspetto cruciale sarebbe anche il bilanciamento dell’uso dei posti letto, ma questo aspetto non verrà considerato nello specifico problema trattato. Infatti, programmare un numero eccessivo di interventi rispetto alla disponibilità di posti letto può creare colli di bottiglia, poiché i pazienti non potrebbero essere ospitati adeguatamente nella fase post-operatoria.
+### Gestione operativa degli interventi elettivi
+A livello operativo, si procede con la schedulazione degli interventi elettivi in base ai blocchi temporali definiti nel livello tattico. Prendendo come esempio la ginecologia, se le sono stati assegnati i blocchi del lunedì pomeriggio e del martedì mattina, si procede a riempire questi slot temporali con interventi specifici di ginecologia. Ogni intervento è caratterizzato da una tipologia specifica, come il parto cesareo, la rimozione di fibromi uterini, il trattamento di malformazioni o interventi su cisti ovariche. Per ogni tipologia di intervento vengono definiti alcuni dati operativi fondamentali.
+#### Dati operativi per la programmazione degli interventi
+![[Pasted image 20250129113542.png]]
+Ogni intervento pianificato ha caratteristiche specifiche:
+1. **Tempo Medio di Durata**: La durata complessiva di un intervento può variare in base al paziente, ma in fase di pianificazione si indica un tempo medio. La durata complessiva dell’intervento include tutte le fasi, dall’ingresso in sala operatoria al risveglio post-anestesia.
+2. **Priorità Clinica**: Ogni intervento elettivo ha una priorità basata sulle condizioni del paziente, valutate attraverso visite di baseline condotte da chirurghi o medici specialisti. Questa priorità è solitamente rappresentata su una scala predefinita.
+3. **Tempo Massimo di Permanenza in Lista d’Attesa**: Per ciascun intervento elettivo viene specificato il tempo massimo di attesa, entro il quale il paziente deve essere chiamato per l’intervento. Questo valore è cruciale per garantire un flusso costante e controllato delle attività.
+### Riempimento dei blocchi temporali con gli interventi
+Prendendo le tipologie di intervento pianificate e i pazienti in lista d'attesa, si procede al riempimento dei blocchi temporali con gli interventi specifici. Ogni blocco temporale ha una durata definita, e all'interno di esso vengono inseriti "rettangolini" rappresentativi di ciascun intervento, con durata variabile in base al tipo. Questa rappresentazione visiva permette di suddividere il blocco temporale in unità più piccole, ciascuna corrispondente alla durata di un singolo intervento, ottimizzando l’utilizzo del tempo disponibile e garantendo una gestione ordinata e funzionale degli interventi programmati.
+#### Gestione dei blocchi temporali: riempimento ed over time
+![[Pasted image 20250129113002.png]]
+Nella pianificazione chirurgica, i blocchi temporali rappresentano l’intervallo di tempo assegnato alle operazioni di una specifica specialità. Ogni blocco ha una durata predefinita e viene suddiviso in unità più piccole, chiamate “mattoncini”, ciascuno rappresentativo di un singolo intervento. Tuttavia, può succedere che la somma delle durate degli interventi non riempia perfettamente il blocco temporale, lasciando spazi vuoti o sforando oltre la durata del blocco.
+##### Gestione del tempo straordinario (over time)
+![[Pasted image 20250129113553.png]]
+Per affrontare il problema dell’eccesso di durata, si può introdurre un blocco di **overtime** (lavoro straordinario), un’estensione temporale aggiuntiva dopo il blocco regolare. L’utilizzo dell’overtime è soggetto a penalizzazioni, dato il maggiore costo rispetto al tempo ordinario; questo sovrapprezzo serve a limitare l'uso e a incentivare l’efficienza nella gestione dei blocchi temporali.
+### Esempio di pianificazione con singola specialità chirurgica
+Consideriamo un esempio semplificato di gestione dei blocchi temporali con una singola specialità chirurgica e una disponibilità di 5 blocchi temporali giornalieri assegnati alle sale operatorie (R1, R2, R3, R4, R5). Immaginiamo di avere tre team chirurgici per la stessa specialità, con una lista d’attesa di pazienti per interventi elettivi. In questo caso, ogni team opera in un blocco temporale specifico (ad esempio, R1, R3 e R4) e la lista d'attesa viene suddivisa tra i vari blocchi, allocando un certo numero di interventi per ciascun blocco.
+#### Limiti di capacità dei blocchi temporali
+Non sempre è possibile gestire l'intera lista d'attesa nei blocchi disponibili, soprattutto quando il numero di interventi supera la capacità complessiva. La programmazione si concentra quindi su interventi prioritari, con eventuali eccedenze rimandate a successivi turni.
+### Consistenza degli assegnamenti dei blocchi temporali
+Nel livello tattico di pianificazione, occorre evitare **assegnamenti inconsistenti**, ovvero situazioni in cui lo stesso team chirurgico si trova assegnato a più blocchi sovrapposti temporalmente. Ad esempio, se i cinque blocchi temporali iniziano e finiscono alla stessa ora, occorre garantire che ogni team operi in un solo blocco per evitare conflitti. Nel caso di sovrapposizioni temporali tra i blocchi, ciascun team deve essere assegnato a un blocco distinto per assicurare l’efficienza operativa.
+### Pianificazione con più specialità chirurgiche
+In un caso più comune e complesso, possiamo avere più specialità che devono condividere i blocchi temporali disponibili. Ad esempio, cinque blocchi temporali con durata uguale sono distribuiti tra diverse specialità. La gestione di questa condivisione richiede una pianificazione strategica per bilanciare le necessità di ogni specialità, ottimizzando l’uso delle risorse disponibili e minimizzando i tempi di inattività e le sovrapposizioni tra team e blocchi temporali.
+#### Assegnazione dei blocchi temporali per diverse specialità chirurgiche
+Quando i blocchi temporali sono sovrapposti, la pianificazione diventa complessa. Supponiamo di avere tre specialità chirurgiche, ciascuna con la propria lista d’attesa. In questo contesto, a livello tattico si assegneranno i blocchi temporali in base alle specialità: ad esempio, due blocchi saranno dedicati alla specialità chirurgica **SS1** (indicata in blu), due blocchi alla specialità **SS2** e uno alla specialità **SS3**. Dopo l’assegnazione, si procede con la schedulazione degli interventi elettivi per ogni specialità, estraendo gli interventi dalle rispettive liste d’attesa e inserendoli nei blocchi assegnati.
+Questa integrazione tra livello tattico e operativo, ovvero colorare i blocchi e riempirli con gli interventi specifici, rappresenta la “dinamica complessiva” del processo di pianificazione che stiamo considerando.
+#### Ottimizzazione del modello decisionale e stakeholders
+La gestione delle sale operatorie richiede un modello decisionale che consideri i molteplici portatori di interesse (stakeholders) coinvolti, ciascuno con obiettivi specifici. Per ottenere una pianificazione ottimale, il modello deve tenere conto delle esigenze di ciascun stakeholder, bilanciando gli interessi comuni e individuali.
+##### Assunzione chiave del modello
+![[Pasted image 20250129114400.png]]
+- **Orizzonte Temporale**: L'orizzonte di pianificazione, che include i livelli tattico e operativo, è generalmente breve e tipicamente mensile per consentire una maggiore efficienza operativa. La durata del livello tattico viene quindi ridotta rispetto alla consueta periodicità più lunga (come un anno) per allinearsi meglio con le esigenze del livello operativo. Questa scelta, tuttavia, può risultare meno gradita ai team chirurgici, poiché richiede di ridefinire le assegnazioni mensilmente, anziché pianificare in anticipo su base annuale.
+- **Interventi Elettivi e Pianificazione a Breve Termine**: Gli interventi programmati non possono essere pianificati con troppo anticipo. Di norma, i pazienti vengono avvisati dell’intervento entro un mese o meno, a seconda del tipo di intervento e delle priorità. Questo richiede un orizzonte temporale di pianificazione che sia a breve termine, adeguato alla natura della programmazione operativa.
+- **Natura Deterministica dei Dati**: Per il nostro modello, assumiamo che tutti i dati siano deterministici. In particolare, ci concentreremo sugli interventi elettivi, escludendo le emergenze, che vengono gestite con risorse ad hoc. Anche la durata di ogni intervento, pur variabile, viene considerata deterministica per semplificazione, benché potrebbe avere componenti stocastiche che renderebbero il modello più complesso.
+##### Considerazioni sulle durate e risorse assegnate
+La durata di un intervento è considerata nella sua totalità, inclusi i tempi pre e post-operatori. Anche se la durata può variare da paziente a paziente, per esigenze di pianificazione viene stimata in base a dati medi, rendendo possibile la programmazione accurata dei blocchi temporali e l'allocazione delle risorse.
+Questi elementi consentono di costruire un sistema integrato e flessibile che bilancia le necessità operative con i requisiti tattici, rispondendo alle esigenze di efficienza e di coordinamento tra diversi stakeholders nel contesto ospedaliero.
+#### Assegnazione dei blocchi temporali e disponibilità di sale operatorie
+Per ogni sala operatoria, è associato un certo numero di blocchi temporali in cui essa è disponibile per gli interventi chirurgici. Ciascun blocco temporale ha una durata specifica e viene assegnato a una singola specialità chirurgica o team. È importante garantire che i blocchi temporali non siano condivisi simultaneamente tra più team o specialità chirurgiche, poiché ogni blocco sarà colorato secondo il colore della specialità a cui è assegnato, indicando il suo utilizzo esclusivo.
+Ogni specialità chirurgica dispone di più team chirurgici e delle risorse necessarie per gli interventi, comprese le attrezzature per l'anestesia. Le sale operatorie sono strutturate per poter eseguire qualsiasi intervento richiesto. L’obiettivo è assegnare ogni blocco temporale a una specifica specialità o team, basandosi sulle liste d’attesa delle varie specialità.
+#### Struttura del modello: specialità chirurgiche e liste d'attesa
+Il modello di pianificazione prevede due elementi principali:
+1. **Specialità Chirurgiche e Tempo Complessivo Disponibile**: Ogni specialità ha una disponibilità complessiva di tempo, definita a livello strategico, che viene rappresentata attraverso la lunghezza dei blocchi temporali colorati. Ciascuna specialità dispone di un certo numero di team chirurgici.
+2. **Liste d'Attesa per Interventi**: Ogni specialità ha la propria lista d'attesa per gli interventi elettivi. Una volta assegnati i blocchi temporali, si procede con la schedulazione degli interventi per riempire i blocchi, utilizzando i dati specifici delle liste d'attesa.
+Dall’altra parte, i blocchi temporali, ciascuno con una durata variabile, sono associati alle sale operatorie. L’assegnazione tattica implica riempire questi blocchi con interventi, rispettando i vincoli di durata e la disponibilità delle risorse.
+#### Gestione di blocchi temporali sovrapposti e overtime
+Un'ulteriore complessità riguarda la gestione di blocchi temporali sovrapposti e l’utilizzo di overtime. Supponiamo che ci siano dieci blocchi temporali assegnati a due sale operatorie (cinque blocchi ciascuna). I blocchi temporali delle due sale sono sovrapposti in termini di durata: il blocco 1 della sala 1 coincide temporalmente con il blocco 6 della sala 2, il blocco 2 con il blocco 7, e così via.
+Alcuni blocchi temporali hanno inoltre un blocco di overtime associato. Ad esempio, il blocco temporale 2 della sala 1 ha due blocchi di overtime, offrendo più tempo disponibile, mentre altri blocchi, come il blocco 7 della sala 2, non dispongono di overtime. Questa variabilità negli overtime rappresenta un tipico scenario operativo che permette di adattare le risorse a esigenze di durata prolungata per specifici interventi.
+#### Strategia di assegnazione per blocchi temporali sovrapposti
+![[Pasted image 20250129115136.png]]
+Nel processo di assegnazione tattica, occorre considerare la sovrapposizione temporale tra i blocchi delle diverse sale operatorie. Ad esempio, il blocco temporale 1 della sala 1 e il blocco temporale 6 della sala 2 sono sovrapposti, e la pianificazione deve garantire che i team assegnati a questi blocchi non interferiscano tra loro, assicurando così una gestione ottimale delle risorse.
+### Assegnazione dei blocchi temporali sovrapposti: struttura del modello
+Nel contesto della pianificazione chirurgica, quando i blocchi temporali sono sovrapposti all'interno della stessa giornata, è necessario considerare attentamente come assegnarli. Ad esempio, i blocchi 1 e 6 del lunedì, 2 e 7 del martedì, e così via, formano gruppi di blocchi sovrapposti. Questi gruppi sono fondamentali, poiché ciascuno indica blocchi che non possono essere assegnati allo stesso team chirurgico contemporaneamente.
+#### Definizione dei gruppi di blocchi sovrapposti
+Ogni gruppo di blocchi sovrapposti comprende i blocchi temporali che, per via della sovrapposizione temporale, devono essere assegnati a team chirurgici distinti. Ad esempio, il team assegnato al blocco 1 non potrà essere assegnato anche al blocco 6; sarà invece necessario assegnare ciascun blocco a un team differente per evitare conflitti.
+#### Obiettivo del modello: colorazione e riempimento dei blocchi
+L'obiettivo finale del modello è:
+1. **Colorare i Blocchi Temporali**: Ogni blocco temporale viene colorato secondo il colore della specialità chirurgica assegnata, in modo da rappresentare visivamente la distribuzione dei tempi per ogni specialità.
+2. **Assegnazione del Team e Riempimento dei Blocchi**: Per ogni blocco colorato, viene assegnato un team specifico che effettuerà gli interventi all'interno di quel periodo. Il blocco viene quindi riempito con gli interventi pianificati, in base alla lista d'attesa della specialità chirurgica.
+Questa struttura complessiva del problema garantisce che tutti i blocchi temporali vengano utilizzati in modo efficiente e organizzato, assicurando la separazione tra i team nei blocchi sovrapposti e ottimizzando le risorse disponibili all'interno dell’ospedale.
+## Identificazione degli elementi per il modello di ottimizzazione
+![[Pasted image 20250129115549.png]]
+Per formulare un modello di ottimizzazione efficace, è essenziale definire gli elementi chiave che caratterizzano il problema e assegnare una notazione precisa a ciascuno di essi. Di seguito descriviamo i principali insiemi e variabili utilizzati nella pianificazione chirurgica.
+### Insieme delle specialità chirurgiche
+Indichiamo con $S$ l'insieme delle specialità chirurgiche disponibili. Ogni specialità viene definita da un codice $s$, che rappresenta una specifica specialità chirurgica. Questo insieme include tutte le specialità presenti nell’ospedale e considerate per la pianificazione.
+### Team chirurgici per ogni specailità
+Ogni specialità chirurgica $s$ ha un insieme $T_s$ di team chirurgici disponibili per operare all'interno di quella specialità. Ogni team all'interno dell'insieme viene indicato con indice $t$. 
+### Liste d'attesa per le specialità chirurgiche
+Ogni specialità $s$ ha una lista d'attesa, indicata con $L_s$, contenente i pazienti che necessitano di intervento. L'indice $p$ viene utilizzato per rappresentare ogni singolo intervento o paziente nella lista d'attesa della specialità $s$. 
+#### Blocchi temporali per la disponibilità delle sale operatorie
+Abbiamo un insieme $B$ di blocchi temporali che rappresentano i periodi di disponibilità delle sale operatorie. Ogni blocco temporale è indicato con l'indice $b$ e può avere una struttura diversa in termini di durata o configurazione. Ad esempio, un blocco temporale può essere giornaliero e avere una durata di 8 ore, oppure può essere diviso in più sotto-blocchi all'interno della stessa giornata. Inoltre, alcuni blocchi temporali possono includere un’estensione di **overtime**.
+La durata del blocco temporale $b$ viene indicata con $D_b$, esprimendo il tempo totale disponibile per quel blocco. 
+#### Tempo complessivo assegnato alle specialità chirurgiche
+Il tempo totale di sala operatoria assegnato a ciascuna specialità chirurgica è determinato in base alle politiche ospedaliere e alle esigenze specifiche dei reparti. Questo tempo complessivo è suddiviso tra i vari blocchi temporali assegnati alla specialità. Esiste un range (o “forchetta”) di valori minimo e massimo che rappresenta il tempo operativo disponibile, stabilito a livello strategico in base all’utilizzo storico delle sale.
+#### Limiti di carico per i team chirurgici
+Per evitare sovraccarichi di lavoro continuativo, ogni team ha un limite massimo di tempo di sala operatoria assegnabile durante il periodo di pianificazione, generalmente su base mensile. Questo limite garantisce che il carico di lavoro sia distribuito in modo equilibrato e sostenibile tra i vari team.
+#### Dati operativi per ogni intervento
+Per ciascun intervento (o paziente) nella lista d'attesa, sono presenti tre dati chiave:
+1. **Durata attesa dell'intervento**: indicata come $D_p$ rappresenta il tempo stimato per l'intervento
+2. **Priorità clinica**: ogni intervento $p$ ha un valore di priorità clinica, che aiuta a determinare l'ordine di trattamento. Questo valore è rappresentato da un coefficiente di peso, $w_p$ che riflette l'urgenza dell'intervento
+Questi dati operativi, insieme ai blocchi temporali e alle risorse disponibili, costituiscono la base per la formulazione del modello di ottimizzazione.
+### Formulazione del modello di ottimizzazione: identificazione delle varaibili decisionali
+Per definire un modello di ottimizzazione, è necessario introdurre le variabili e le decisioni che guideranno l'assegnazione dei blocchi temporali, dei team chirurgici e delle risorse di overtime. Di seguito descriviamo gli elementi chiave di questo processo decisionale.
+#### Coefficiente di peso e durata complessiva dell'intervento
+Il **coefficiente di peso** è associato al tempo massimo che un paziente può permanere in lista d’attesa, permettendo di assegnare priorità agli interventi in base alla loro urgenza. La **durata attesa dell’intervento** è il tempo totale necessario, inclusi il tempo effettivo di utilizzo della sala operatoria e le fasi successive come il risveglio del paziente e la pulizia della sala. Questo tempo complessivo rappresenta il tempo totale da allocare per ogni intervento.
+#### Decisioni tattiche ed operative
+Le decisioni si suddividono in:
+1. **Decisioni a Livello Tattico**: Riguardano l’assegnazione dei blocchi temporali alle specialità chirurgiche e ai team chirurgici. Per ogni blocco temporale, è necessario stabilire quale team chirurgico e quale specialità avranno accesso, colorando il blocco temporale per rappresentare questa assegnazione.
+2. **Decisioni a Livello Operativo**: Riguardano la schedulazione specifica degli interventi per ogni team all’interno dei blocchi temporali assegnati. Bisogna inoltre gestire l'uso dell'overtime per alcuni blocchi temporali, decidendo se utilizzarlo e per quali interventi.
+#### Variabili decisionali per il modello
+Le variabili decisionali possono essere descritte come variabili **binare**, poiché assumono valori di 1 (se l'assegnazione o l'azione è effettuata) o 0 (se non viene effettuata). Le principali variabili sono:
+1. **Variabile tattica**: la variabile $x_{t,b}^{(s)}$ rappresenta l'assegnazione tattica, dove: 
+	1. $x_{t,b}^{(s)} = 1$ se il team $t$ della specialità chirurgica $s$ è assegnato al blocco $b$
+	2. $x_{t,b}^{(s)} = 0$ se non assegnato a blocco. 
+	Questa variabile permette di “colorare” i blocchi temporali in base alla specialità e al team assegnati.
+2. **Variabile operativa**: La variabile $y^{(s)}_{t,p,b}$, dove: 
+	1. $y^{(s)}_{t,p,b} = 1$ se il team $t$ della specialità $s$ esegue l'intervento $p$ nel blocco $b$
+	2. $y^{(s)}_{t,p,b} = 0$ se l'intervento $p$ non viene eseguito in quel blocco. 
+	Questa variabile consente di assegnare i singoli interventi all'interno dei blocchi temporali.
+3. **Variabile di Utilizzo dell’Overtime**: La variabile $z_{s,t,b}$, dove: 
+	1. $z_{s,t,b} = 1$ se il team $t$ della specialità $s$ utilizza il blocco di overtime associato al blocco $b$
+	2. $z_{s,t,b} = 0$ se l'overtime non viene utilizzato
+	Questa variabile serve a monitorare e controllare l’utilizzo dell'overtime, tenendo conto dei costi aggiuntivi.
+##### Rappresentazione ed obiettivo del modello
+La combinazione delle variabile binarie $x_{t,b}^{(s)}, y_{s,t,p,b}$ e $z_{s,t,b}$ consente di costruire un modello decisionale completo che permette: 
+- La distribuzione ottimale dei blocchi temporali tra le specialità e i team chirurgici;
+- La schedulazione precisa degli interventi nei blocchi temporali;
+- La gestione strategica dell'uso dell'overtime.
+Attraverso queste variabili, il modello fornisce una soluzione ottimizzata per l'assegnazione delle risorse chirurgiche, tenendo conto delle priorità cliniche, della durata attesa degli interventi e delle limitazioni operative.

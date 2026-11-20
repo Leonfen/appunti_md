@@ -1,0 +1,240 @@
+# Anemia falciforme: caratteristiche e meccanismi
+![[Pasted image 20241020000204.png]]
+L'enamia falciforme è una forma di anemia emolitica piuttosto comune. Il termine "falciforme" si riferisce alla forma assunta dalle emazie (globuli rossi) quando subiscono una defromazione dovuta a una specifica alterazione genetica. Queste cellule, invece di mantenere la loro normale forma discoidale, assumono una caratteristica forma a falce. Questo cambiamento di forma rende le emazie meno elastiche e più soggette ad emolisi (distruzione prematura) perchè non riecsono a deformarsi come dovrebbero per attraversare i capillari più stretti. Inoltre, la deformazione delle emazie provoca crisi vaso-occlusive, perchè i globuli rossi alterati tendono a bloccare i vasi sanguigni più piccoli, ostacolando la circolazione del microcircolo e causando anche ischemia (riduzione dell'afflusso di ossigeno al tessuto). 
+## Alterazione genetica e mutazione della beta globina
+L'anemia falciforme è causata da una mutazione genetica che colpisce la catena beta dell'emoglobina, proteina essenziale per il trasporto di ossigeno nel sangue. Questa mutazione, di tipo missenso, provoca la sostituzione di un amminoacido, il glutammato, con la valina. Questa variazione genetica dà origine a un tipo di emoglobina patologica nota come "emoglobina S" (HbS). In condizioni di carenza di ossigeno o altre situazioni che alterno l'equilibrio fisiologico, l'emoglobina S tende a polimerizzare, formando aggregati che alterano la struttura del globulo rosso. Ciò porta a deformazioni cellulari che causano anemia emolitica, occlusione dei piccoli vasi sanguigni e crisi ischemiche. 
+### Struttura dell'emoglobina
+![[Pasted image 20241020122551.png]]
+L'emoglobina è composta da quattro diverse subunità proteiche: 
+- Due catene alfa
+- Due catene beta
+Queste formano un tetramero. 
+L'emoglobina più comune negli adulti è l'emoglobina A, costituita da due catene alfa e due catene beta (alfa2-beta2). Esistono poi altre forme minori di emoglobina, come l'emoglobina A2 (alfa2-delta2) e l'emoglobina fetale (alfa2-gamma2). Nell'anemia falciforme, la mutazione produce un'emoglobina anomala, denominata HbS, che sostituisce l'emoglobina normale beta con una versione difettosa, causando così la formazione dei globuli rossi alterati (alfa2-betaS2). 
+#### Protezione contro la malaria
+![[Pasted image 20241020122759.png]]
+Aspetto interessante dell'anemia falciforme è la sua diffusione nelle popolazioni afroamericane, in cui circa il 10% è portatore del tratto falciforme. Questo fenomeno è legato alla protezione contro la malaria, una malattia causata dal "Plasmodium Falciparum". Le persone eterozigoti per la mutazione HbS (che portano una sola copia di gene mutato) sono protette contro le forme più gravi di malaria. Questo perchè può rompersi più facilmente, rendendo difficile al parassita della malaria di completare il suo ciclo vitale all'interno del globulo rosso. In questo modo, le persone con anemia falciforme o portatori del tratto falciforme hanno una minore densità parassitaria rispetto agli individui senza mutazione, riducendo così la gravità della malattia malarica. 
+#### Meccanismo di protezione contro la malaria
+![[Pasted image 20241020123022.png]]
+Quando il parassita della malaria infetta i globuli rossi, consuma ossigeno e abbassa il pH all'interno della cellula. Queste condizioni favoriscono la falcizzazione dei globuli rossi infetti, rendendoli più suscettibili alla distruzione. Inoltre, il parassita non è in grado di produrre una proteina fondamentale, denominata PfEMP1, che gli consente di aderire all'endotelio (il rivestimento interno dei vasi sanguigni). Questa proteina è necessaria per una delle complicanze più gravi della malaria, ovvero la localizzazione cerebrale della malattia, che può portare a condizioni letali.
+In assenza della proteina PfEMP1, i globuli rossi infetti non possono aderire ai vasi sanguigni e vengono rapidamente eliminati dal sistema immunitario attraverso i fagociti (cellule che "inghiottono" e distruggono cellule alterate o infette). Questo meccanismo di rimozione rapida limita l'infezione e la diffusione del parassita all'interno del corpo, riducendo il rischio di complicanze gravi e mortali legate alla malaria.
+![[Pasted image 20241020123401.png]]
+#### Conseguenze della falcizzazione
+La falcizzazione dei globuli rossi ha diversi effetti negativi sull'organismo. Le emazie deformate non solo sono più fragili e vengono distrutte più velocemente, ma tendono anche a ostruire i piccoli vasi sanguigni. Questa ostruzione del microcircolo causa crisi vaso-occlusive, che possono manifestarsi con dolore intenso, danni tissutali e ridotta perfusione degli organi, contribuendo a ischemie e complicanze multiple. I tessuti e gli organi privati di un adeguato afflusso di ossigeno possono subire danni irreversibili, peggiorando il quadro clinico.
+#### Fagocitosi e rimozione dei rossi alterati
+I globuli rossi falciformi sono rapidamente riconosciuti e distrutti dai fagociti nel fegato e nella milza. Questo processo di rimozione accelera la riduzione della vita media di globuli rossi, portando ad anemia cronica, poichè l'organismo non è in grado di produrre globuli rossi nuovi in modo abbastanza rapido da sostituire quelli distrutti. Di conseguenza, l'anemia falciforme è caratterizzata da una continua distruzione delle emazie e da una produzione insufficiente di nuovi globuli rossi. 
+#### Polimerizzazione dell'emoglobina S
+![[Pasted image 20241020124348.png]]
+In condizioni di basso ossigeno o pH ridotto, l'emoglobina S tende a formare polimeri all'interno del globulo rosso. Questa polimerizzazione trasforma il citosol, solitamente liquido, in una massa più viscosa. Questa maggiore viscosità compromette ulteriormente la flessibilità del globulo rosso, contribuendo alla sua forma a falce e al suo malfunzionamento nel trasporto dell'ossigeno. Il ciclo di polimerizzazione e falcizzazione peggiora in situazioni di stress fisico, febbre, infezioni o disidratazione, scatenando crisi emolitiche o vaso-occlusive.
+#### Falcizzazione e deossigenazione delle emazie
+Man mano che la cellula continua a perdere ossigeno, i globuli rossi iniziano a deformarsi, assumendo una forma caratteristica di ago o falce. Questa deformazione aumenta la fragilità delle cellule, che diventano più suscettibili alla fagocitosi, ovvero vengono facilmente eliminate dai fagociti. La severità dell'anemia falciforme dipende anche dalla quantità di emoglobina normale presente all'interno del globulo rosso. L'emoglobina normale, infatti, contrasta il processo di falcizzazione poiché non si polimerizza come l'emoglobina S patologica. Di conseguenza, nelle persone eterozigoti, che possiedono sia emoglobina normale (HbA) che patologica (HbS), il fenomeno della falcizzazione si manifesta più raramente.
+#### Ruolo degli eterozigoti e dell'emoglobina normale
+![[Pasted image 20241020125605.png]]
+Gli eterozigoti, ossia individui con una copia di gene normale e una mutata, producono una parte di emoglobina normale, che offre una certa protezione contro la falcizzazione. In questi individui, solo in condizioni estreme di ipossia (basso livello di ossigeno) si può osservare il fenomeno della falcizzazione, rendendo la malattia meno grave rispetto agli individui omozigoti, che non dispongono di emoglobina normale. Quindi, mentre gli omozigoti sviluppano forme più severe di anemia falciforme, gli eterozigoti godono di una protezione parziale grazie alla presenza di HbA.
+### Emoglobina fetale e sua funzione protettiva
+Durante lo sviluppo fetale, l'emoglobina predominante è l'emoglobina fetale (HbF), che fornisce un ulteriore meccanismo di difesa contro la polimerizzazione. Fino al quinto o sesto mese di vita intrauterina, la presenza di HbF protegge i globuli rossi dalla falcizzazione. Di conseguenza, anche nei neonati con anemia falciforme, la malattia tende a manifestarsi più tardi, quando l'emoglobina fetale viene gradualmente sostituita dall'emoglobina adulta.
+#### Emoglobina C e rischio aumentato di falcizzazione
+![[Pasted image 20241020125917.png]]
+Un'altra variante dell'emoglobina, l'emoglobina C (HbC), è presente in una piccola percentuale della popolazione afroamericana. Quando una persona è eterozigote sia per l'emoglobina S che per l'emoglobina C, il rischio di falcizzazione aumenta. Questo avviene perché l'emoglobina C favorisce la disidratazione del globulo rosso, peggiorando ulteriormente il processo di falcizzazione e rendendo le cellule più soggette a polimerizzazione.
+#### Fattori che influenzano la falcizzazione
+![[Pasted image 20241020130131.png]]
+Vi sono fattori che possono aggravare o alleviare la falcizzazione. Ad esempio, la disidratazione intracellulare, che aumenta la concentrazione di emoglobina, facilita al polimerizzazione dell'emoglobina S. Al contrario, condizioni che riducono la sintesi dell'emoglobina, come l'alfa-talassemia, attenuano la gravità della malattia perchè i globuli rossi contengono anche meno emoglobina, riducendo così la probabilità di polimerizzazione. Quindi, al quantità di emoglobina all'interno del globulo rosso gioca un ruolo cruciale: più alta è la concentrazione di emoglobina, maggiore sarà anche la possibilità di polimerizzazione e falcizzazione. 
+#### Ruolo del pH intracellulare
+![[Pasted image 20241020130251.png]]
+Un altro fattore chiave è il pH intracellulare. Quando il pH diminuisce, si riduce l'affinità dell'emoglobina per l'ossigeno, favorendo la deossigenazione dell'emoglobina S. La deossigenazione aumenta la probabilità di polimerizzazione e, di conseguenza, di falcizzazione. Quindi, condizioni di acidità intracellulare, che riducono l'affinità dell'emoglobina per l'ossigeno, peggiorano il quadro clinico.
+#### Transito del microcircolo ed occlusione vascolare
+![[Pasted image 20241020130651.png]]
+Il passaggio prolungato dei globuli rossi deformati nei piccoli vasi sanguigni aumenta il rischio di occlusione. Le emazie falciformi hanno una ridotta capacità di deformarsi e tendono a bloccare il flusso sanguigno, soprattutto nei tratti più lunghi del microcircolo. Questo rallentamento del flusso può causare occlusioni vascolari, che contribuiscono alle crisi vaso-occlusive tipiche della malattia. L'infiammazione dei vasi sanguigni peggiora ulteriormente la situazione, poiché aumenta l'adesione dei leucociti all'endotelio, aggravando le crisi vaso-occlusive.
+##### Danno cumulativo e sindrome dolorosa
+![[Pasted image 20241020131055.png]]
+Il processo di falcizzazione ha un effetto cumulativo. Più volte si verifica il fenomeno, maggiore è il danno complessivo al tessuto. Ogni ciclo di polimerizzazione e falcizzazione peggiora progressivamente la capacità del globulo rosso di deformarsi e attraversare il microcircolo, portando a un accumulo di danno. Questo danno cumulativo si manifesta clinicamente attraverso sindromi dolorose acute e croniche, spesso associate a episodi di occlusione vascolare e ischemia tissutale.
+### Falcizzazione e danno microvascolare
+![[Pasted image 20241020143424.png]]
+Il processo di falcizzazione dei globuli rossi innesca una serie di danni a livello del microcircolo. Man mano che il flusso sanguigno rallenta, la falcizzazione di altre cellule aumenta, peggiorando ulteriormente la circolazione. La deossigenazione dell'emoglobina S patologica provoca l'entrata di ioni e la fuoriuscita di acqua e potassio dalle cellule, portando alla polimerizzazione dell'emoglobina. In casi avanzati, il danno diventa irreversibile, e le cellule subiscono emolisi. Tuttavia, in alcune situazioni, il globulo rosso può tornare alla sua forma normale attraverso la riossigenazione, anche se un danno permanente rimane. Questo ciclo di falcizzazione e riossigenazione porta a una progressiva alterazione della cellula, rendendola sempre più fragile e incline a nuove falcizzazioni e successiva emolisi.
+#### Tipi di emolisi: extravascolare e intravascolare
+![[Pasted image 20241020144104.png]]
+Esistono due tipi di emolisi che possono verificarsi nel contesto dell'anemia falciforme. La prima è l'emolisi extravascolare, in cui le cellule irreversibilmente falcizzate vengono catturate dal sistema immunitario, in particolare nel microcircolo della milza, e distrutte. La seconda è l'emolisi intravascolare, in cui i globuli rossi si rompono direttamente all'interno del circolo sanguigno a causa della loro fragilità meccanica. Anche un lieve trauma può causare la lisi (rottura) dei globuli rossi, poiché sono estremamente fragili.
+#### Occlusioni microvascolari e fattori locali
+Le occlusioni del microcircolo rappresentano la principale manifestazione clinica dell'anemia falciforme. Non sono solo dovute ai globuli rossi alterati, ma coinvolgono anche danni alla membrana vascolare, fattori locali, molecole di adesione e leucociti che si accumulano nei vasi. Questi fattori aggravano la condizione, alterando ulteriormente il microcircolo e rallentando il flusso sanguigno, peggiorando la situazione dei pazienti con cellule malate.
+##### Riduzione dell'ossido nitrico e effetti vascolari
+![[Pasted image 20241020144324.png]]
+Un'altra complicanza importante è la riduzione del monossido di azoto (NO), una molecola che agisce come potente vasodilatatore. Il monossido di azoto aiuta a mantenere i vasi aperti, permettendo un corretto flusso sanguigno. Quando i livelli di NO si riducono, i vasi si restringono, complicando ulteriormente il passaggio delle emazie falciformi e aggravando il rallentamento del flusso. Oltre a questo, il NO inibisce l'aggregazione delle piastrine. Con la sua riduzione, l'aggregazione piastrinica aumenta, contribuendo ulteriormente all'occlusione vascolare, con il rischio di trombosi (formazione di coaguli).
+##### Emopoiesi compensatoria e alterazioni ossee
+![[Pasted image 20241020152320.png]]
+L'emolisi persistente porta a una risposta compensatoria da parte dell'organismo, che stimola la produzione di eritropoietina per aumentare la produzione di globuli rossi nel midollo osseo. Questa attività intensa del midollo osseo può causare anomalie, come la formazione di osso nuovo, portando a condizioni patologiche come zigomi prominenti o "cranio a spazzola", fenomeni tipici dell'emopoiesi extra-midollare. Questi cambiamenti strutturali riflettono lo sforzo dell'organismo di compensare la perdita di globuli rossi attraverso la neoformazione.
+##### Splenomegalia e autoplenectomia
+![[Pasted image 20241020153620.png]]
+L'emolisi extravascolare, che avviene principalmente nella milza, porta a un ingrossamento della stessa (splenomegalia). Tuttavia, a causa delle occlusioni a livello del microcircolo splenico, la milza può subire infarti, portando alla sua fibrosi e alla perdita funzionale. Questo processo culmina in una condizione chiamata autosplenectomia, in cui la milza, pur essendo fisicamente presente, diventa non funzionale. Questa situazione compromette ulteriormente la capacità dell'organismo di filtrare i globuli rossi alterati e i patogeni.
+#### Complicazioni nei vari distretti del corpo
+Le occlusioni del microcircolo possono manifestarsi in diversi distretti del corpo, tra cui ossa, cervello, reni, fegato, vasi polmonari e tessuti sottocutanei. Nei pazienti con anemia falciforme si osservano spesso ulcere cutanee, specialmente agli arti inferiori, causate dalla scarsa circolazione sanguigna. Le crisi dolorose e vaso-occlusive possono interessare varie parti del corpo, tra cui mani, piedi e addome, provocando un'intensa sofferenza.
+#### Condizioni che favoriscono la falcizzazione
+![[Pasted image 20241020153835.png]]
+Le crisi vaso-occlusive e le complicanze associate all'anemia falciforme possono essere scatenate o aggravate da una serie di fattori, tra cui la disidratazione, che aumenta la concentrazione intracellulare di emoglobina, facilitando la polimerizzazione. Anche condizioni come acidosi (riduzione del pH), infezioni e ipossia (bassi livelli di ossigeno) possono peggiorare il quadro clinico, favorendo la falcizzazione dei globuli rossi.
+#### Peggioramento della falcizzazione e polimerizzazione dell'emoglobina
+![[Pasted image 20241020154929.png]]
+Le persone portatrici del tratto falciforme (HPS) devono prestare molta attenzione a fattori che possono peggiorare la loro condizione, come infezioni o disidratazione, che facilitano la polimerizzazione dell'emoglobina e quindi la falcizzazione dei globuli rossi. Quando un paziente con anemia falciforme sviluppa un'infezione o si disidrata, è fondamentale il ricovero per stabilizzare la situazione, altrimenti si rischiano crisi vaso-occlusive e dolorose che possono portare a infarti degli organi coinvolti, come polmoni, fegato, cervello, milza, pene e mani. I dolori possono essere simili a quelli dell'osteomielite, un'infezione ossea molto dolorosa.
+#### Sindrome toracica acuta e crisi vaso-occlusive polmonari
+![[Pasted image 20241020160417.png]]
+Una complicanza grave dell'anemia falciforme è la sindrome toracica acuta, causata da crisi vaso-occlusive nei polmoni, spesso innescate da infezioni. La falcizzazione nel microcircolo polmonare non solo porta a infarti polmonari, ma compromette anche la funzione principale dei polmoni: ossigenare il sangue. La mancata ossigenazione dei globuli rossi aggrava ulteriormente il ciclo vizioso della falcizzazione, con conseguenze potenzialmente letali. Inoltre, altre complicanze includono priapismo, ictus, retinopatia e ischemie che possono colpire diversi organi, causando danni gravi e, in alcuni casi, la morte delle cellule a valle dell'ischemia.
+Priapismo: Erezione patologica del pene ingorgo del sistema venoso di deflusso ematico nei corpi cavernosi
+##### Crisi da sequestro splenico e crisi aplastiche
+![[Pasted image 20241020160707.png]]
+Un'altra complicanza frequente è il sequestro splenico, dove la milza ingrossata sequestra un gran numero di globuli rossi, causando una riduzione del volume di sangue circolante (ipovolemia) e portando allo shock. Le crisi aplastiche, invece, si verificano quando il midollo osseo non riesce a produrre nuovi globuli rossi, spesso a causa di infezioni come il parvovirus B19. In questi casi, i pazienti, già affetti da anemia emolitica, devono essere ricoverati e trasfusi, poiché la mancanza di globuli rossi compromette la stabilità emodinamica.
+##### Ipossia tissutale cronica e ritardo della crescita nei bambini
+![[Pasted image 20241020161433.png]]
+Nei bambini, le crisi occlusive nel microcircolo causano un'ipossia cronica (mancanza di ossigeno) nei tessuti, il che può portare a un rallentamento della crescita e dello sviluppo. La carenza di ossigeno a lungo termine compromette lo sviluppo fisico e può portare a gravi ritardi nella crescita.
+#### Ipostenuria e disidratazione
+A livello renale, la falcizzazione può causare ipostenuria, ovvero l'incapacità di concentrare l'urina. Questo provoca disidratazione, che a sua volta aggrava ulteriormente la falcizzazione, creando un circolo vizioso in cui le cellule si disidratano, facilitando la polimerizzazione dell'emoglobina.
+#### Autosplenectomia e rischio di infezioni
+![[Pasted image 20241020161916.png]]
+La splenectomia funzionale, nota come autosplenectomia, è una condizione in cui la milza, pur essendo presente, non funziona correttamente a causa degli infarti ripetuti. Questo aumenta il rischio di infezioni da parte di organismi capsulati come _Neisseria meningitidis_, _Streptococcus pneumoniae_, e _Haemophilus influenzae_. Nei pazienti con autosplenectomia è fondamentale vaccinarsi e seguire una profilassi antibiotica per prevenire infezioni gravi.
+#### Diagnosi e variabilità della malattia
+![[Pasted image 20241020162420.png]]
+La gravità dell'anemia falciforme varia tra i pazienti a causa di diversi fattori, inclusa la genetica e la quantità di emoglobina normale presente. La diagnosi può essere effettuata attraverso test specifici per l'emoglobina falciforme, esaminando le cellule del paziente in condizioni alterate, come il pH modificato. È possibile anche una diagnosi prenatale mediante l'analisi del DNA fetale per individuare la presenza dell'emoglobina S.
+#### Prognosi e terapia
+La sopravvivenza dei pazienti con anemia falciforme è migliorata grazie alle cure moderne, con il 90% dei pazienti che sopravvive fino a 20 anni e il 50% che supera i 50 anni. Tuttavia, la malattia rimane invalidante e influisce significativamente sulla qualità della vita. La terapia attuale include l'uso di idrossiurea, un farmaco che inibisce la sintesi del DNA e viene utilizzato anche in alcune malattie oncologiche. Nell'anemia falciforme, l'idrossiurea aumenta la produzione di emoglobina fetale (HbF), che, come detto in precedenza, contrasta la falcizzazione, riducendo la polimerizzazione dell'emoglobina S. Inoltre, l'idrossiurea ha un effetto antinfiammatorio, inibendo la produzione di globuli bianchi e aiutando a controllare le complicanze infiammatorie della malattia.
+### Terapie per anemia falciforme: L-glutamina e idrossiurea
+![[Pasted image 20241020162951.png]]
+Uno dei farmaci utilizzati nel trattamento dell'anemia falciforme è la L-glutamina, che aiuta a ridurre le crisi dolorose, probabilmente grazie alla sua azione antiossidante sui globuli rossi. Insieme all'idrossiurea, che abbiamo visto precedentemente, la L-glutamina costituisce una parte importante della terapia. L'idrossiurea non solo aumenta la produzione di emoglobina fetale, che contrasta la polimerizzazione dell'emoglobina S, ma ha anche un effetto antinfiammatorio, riducendo la produzione di globuli bianchi.
+#### Trapianto di cellule staminali e editing genetico
+![[Pasted image 20241020163353.png]]
+Per i casi più gravi, è possibile considerare il trapianto di cellule staminali, che mira a sostituire le cellule staminali patologiche con quelle normali. Questo intervento consente di modificare la produzione di globuli rossi, riducendo la presenza di emoglobina falciforme. Un'altra strada promettente è l'editing genetico. Utilizzando virus modificati, è possibile introdurre il gene sano nelle cellule staminali del paziente, permettendo loro di produrre emoglobina normale al posto di quella falciforme. Tuttavia, questa terapia è ancora sperimentale e richiede ulteriori studi per essere applicata su larga scala.
+## Talassemia
+![[Pasted image 20241020163510.png]]
+Dopo aver affrontato l'anemia falciforme, il prossimo argomento che tratteremo riguarda la talassemia, un altro gruppo di patologie del sangue. Le talassemie sono disturbi genetici che influenzano la produzione di emoglobina, ma prima di entrare nel dettaglio, ci prendiamo una breve pausa.
+### Approccio alla comprensione della patologia
+![[Pasted image 20241020170227.png]]
+L'obiettivo del nostro corso non è solo imparare nozioni teoriche, ma anche comprendere i meccanismi sottostanti alle malattie. Ad esempio, è importante capire perché si verificano l'emolisi extravascolare e intravascolare e come il nostro organismo risponde a tali condizioni. Queste conoscenze non sono solo rilevanti per chi vuole specializzarsi in ematologia, ma per tutti i medici, poiché offrono le basi per comprendere molte altre patologie.
+### Importanza della patogenesi molecolare
+Oggi la medicina si concentra sempre di più sui meccanismi patogenetici a livello molecolare. Conoscere i processi biologici di base è essenziale per capire le malattie e le loro cure. Ad esempio, nella leucemia mieloide cronica, la traslocazione cromosomica tra il cromosoma 9 e il cromosoma 22 crea il gene di fusione BCR-ABL, che porta alla produzione di una proteina con attività tirosin-chinasica aumentata. Questo meccanismo molecolare spiega la proliferazione cellulare incontrollata e l'inibizione dell'apoptosi. Comprendere queste dinamiche è fondamentale per trattare la patologia.
+### Statistica e importanza degli studi scientifici
+La statistica è un altro elemento chiave della formazione medica moderna. Spesso, le nuove conoscenze non vengono apprese dai libri, ma attraverso la lettura di articoli scientifici che si basano su dati statistici. È quindi cruciale saper interpretare questi dati per aggiornarsi costantemente e applicare le migliori pratiche nella propria professione.
+#### Importanza della statistica in medicina
+Uno degli esami fondamentali, che inizialmente può sembrare arido, è la statistica. Questo strumento è essenziale per comprendere meglio l'efficacia di terapie e farmaci. Ad esempio, la statistica spiega perché un antibiotico può essere più efficace di un altro in una certa infezione o perché un chemioterapico funziona meglio in un determinato tipo di tumore. Attraverso i dati statistici si analizzano risposte terapeutiche e tassi di sopravvivenza. Anche se può non essere subito evidente, col tempo diventa chiaro quanto sia fondamentale la statistica per interpretare i risultati clinici.
+### Talassemia: patologia e genetica
+Ora parliamo della talassemia, una patologia genetica che coinvolge la produzione di emoglobina. L'emoglobina è composta da quattro catene di globina: due alfa e due beta. La produzione delle catene alfa è codificata da geni sul cromosoma 16, mentre quella delle catene beta è codificata da un gene sul cromosoma 11. Nella beta-talassemia, il difetto genetico riguarda la catena beta, riducendone la sintesi, mentre nella alfa-talassemia il problema riguarda la catena alfa, ma essendo codificata da due geni, occorrono più mutazioni per manifestare la malattia.
+### Effetti dell'eccesso di globina
+Un problema associato alla talassemia non è solo la carenza nella sintesi di una delle catene di globina, ma anche l'eccesso dell'altra catena non utilizzata. Questo squilibrio porta alla rottura accelerata dei globuli rossi (emolisi), causando anemia. Le sindromi talassemiche sono tipiche delle popolazioni del Mediterraneo e, come l'anemia falciforme, offrono una certa protezione contro la malaria.
+#### Associazioni fra talassemia e anemia falciforme
+In alcuni casi, una persona può essere portatrice sia di talassemia che di anemia falciforme. Questa doppia eterozigosi può manifestarsi in forma di microdrepanocitosi, una condizione in cui si combinano le caratteristiche di entrambe le malattie. Storicamente, la malaria ha selezionato geneticamente persone con queste alterazioni, poiché erano più resistenti alla malattia. Tuttavia, quando due persone con tali alterazioni genetiche si univano e avevano figli, il rischio di trasmettere forme gravi delle malattie aumentava.
+#### Terapie e prospettive future
+Oltre all'uso dell'idrossiurea e della L-glutamina per ridurre le crisi dolorose, si stanno esplorando terapie innovative come il trapianto di cellule staminali e l'editing genetico, che mirano a sostituire i geni difettosi con quelli sani per ripristinare la produzione di emoglobina normale. Queste terapie, ancora in fase sperimentale, potrebbero rappresentare una svolta nella cura delle malattie ematologiche.
+#### Talassemia: ridotta produzione di beta-globina e sbilanciamento delle catene alfa
+![[Pasted image 20241020171244.png]]
+La talassemia è una malattia genetica che colpisce la produzione delle catene di globina, in particolare la beta-globina nel caso della beta-talassemia. In questa condizione, la ridotta produzione di beta-globina si accompagna a un'eccessiva produzione di catene alfa, creando uno squilibrio che influisce negativamente sulla formazione e la durata di vita dei globuli rossi. I globuli rossi prodotti sono meno numerosi e sopravvivono per un periodo di tempo più breve rispetto a quelli normali.
+#### Variabilità clinica della talassemia
+La gravità della beta-talassemia varia notevolmente a seconda del tipo di mutazione genetica coinvolta. Poiché i geni responsabili della sintesi della beta-globina sono due, la malattia può manifestarsi in modi diversi a seconda che uno o entrambi i geni siano mutati e del tipo di mutazione presente. Ci sono due tipi principali di mutazioni che interessano la beta-globina:
+- **Beta-0**: assenza completa di produzione di beta-globina.
+- **Beta-plus (β+)**: ridotta sintesi di beta-globina, ma con una parte ancora funzionante.
+![[Pasted image 20241020171648.png]]
+Sono state identificate oltre 100 mutazioni che colpiscono la beta-globina, quindi esistono molti fenotipi differenti. Le mutazioni possono colpire diverse regioni del gene, come lo splicing (causando una ridotta sintesi) o il promotore (riducendo la trascrizione). In altri casi, la mutazione causa un'interruzione prematura della catena beta, impedendo del tutto la produzione di globina (beta-0), che porta a forme cliniche più gravi.
+![[Pasted image 20241020172042.png]]
+#### Caratteristiche dei globuli rossi nei pazienti talassemici
+![[Pasted image 20241020172219.png]]
+I globuli rossi nei pazienti con talassemia sono piccoli (microcitici) e ipocromici (poco colorati), con un volume corpuscolare medio (MCV) ridotto e una bassa concentrazione di emoglobina (MCH). Questo è dovuto alla ridotta quantità di emoglobina presente nelle cellule, che ne compromette la funzionalità. Quando si osservano questi globuli rossi in un esame del sangue, è fondamentale escludere altre cause come la carenza di ferro prima di diagnosticare una talassemia.
+#### Diagnosi della talassemia
+La diagnosi della talassemia si basa su diverse analisi, tra cui:
+- **Esame del bilancio del ferro**: per escludere l'anemia da carenza di ferro.
+- **Elettroforesi dell'emoglobina**: per quantificare le diverse forme di emoglobina presenti (HbA, HbA2, HbF, ecc.) e determinare se c'è uno squilibrio nelle catene alfa e beta.
+A seconda del quadro clinico, la talassemia può essere classificata in:
+- **Talassemia minor**: portatori sani con sintomi lievi.
+- **Talassemia intermedia**: sintomi moderati.
+- **Talassemia major**: la forma più grave, che comporta anemia grave e altre complicanze.
+#### Conseguenze della sbilanciata produzione di globina
+Oltre a produrre pochi globuli rossi, i pazienti talassemici presentano un accumulo di catene alfa in eccesso. Queste catene precipitano all'interno dei globuli rossi, formando inclusioni insolubili che danneggiano la membrana cellulare. Questo danno porta a una riduzione della vita media delle cellule, poiché i globuli rossi vengono eliminati prematuramente dal sistema immunitario, principalmente a livello della milza (emolisi extravascolare).
+#### Eritropoiesi infefficace
+![[Pasted image 20241020173217.png]]
+Nel midollo osseo, la produzione di globuli rossi (eritropoiesi) è aumentata per compensare la distruzione precoce dei globuli rossi. Tuttavia, a causa del danno delle membrane cellulari e dell'accumulo di catene alfa, molti precursori eritroidi vanno incontro a morte cellulare programmata (apoptosi). Si stima che fino al 70-80% dei precursori eritroidi subisca apoptosi, portando a un'**eritropoiesi inefficace**.
+#### Conseguenze dell'eritropoiesi extramidollare
+![[Pasted image 20241020173257.png]]
+In risposta alla distruzione dei globuli rossi e alla produzione inefficace di nuovi globuli, l'organismo cerca di compensare con l'**eritropoiesi extra-midollare**, ovvero la produzione di globuli rossi al di fuori del midollo osseo, come nella milza o in altri organi. Questo processo può causare deformità ossee e la formazione di masse extra-ossee, che si possono manifestare in diverse parti del corpo, inclusi torace, addome e bacino.
+#### Complicanze della talassemia
+La talassemia non si limita a influenzare i globuli rossi. Le complicanze includono anemia grave, ipoperfusione renale, iperplasia del midollo osseo e danni multiorgano. I globuli rossi patologici vengono fagocitati più facilmente dalla milza, causando ingrossamento splenico (splenomegalia) e ulteriore emolisi.
+##### Eritropoiesi inefficace e accumulo di ferro
+![[Pasted image 20241020235438.png]]
+Nei pazienti affetti da talassemia, l'eritropoiesi inefficace porta a una serie di conseguenze patologiche. I progenitori eritroidi, che sono aumentati in numero, sottraggono nutrienti ad altri tessuti e inducono un fenomeno pericoloso. L'organismo, percependo erroneamente che la produzione di globuli rossi è insufficiente, come se mancasse il ferro, reagisce stimolando la produzione di un ormone chiamato eritroferone. L'eritroferone inibisce la produzione di epcidina, un ormone che regola l'assorbimento intestinale del ferro. Quando l'epcidina viene inibita, l'assorbimento di ferro nell'intestino aumenta, anche se l'organismo ha già abbondanza di ferro.
+Questo processo porta a un accumulo di ferro, che causa una condizione nota come **emocromatosi secondaria**. Il ferro si accumula in organi vitali come il cuore e il fegato, causando danni significativi. Inoltre, i pazienti talassemici che necessitano di trasfusioni regolari ricevono ulteriori quantità di ferro con ogni trasfusione, aggravando il sovraccarico di ferro. Questo eccesso di ferro può diventare una delle principali cause di mortalità nei pazienti, con complicanze gravi come lo scompenso cardiaco e l'insufficienza epatica.
+#### Sovraccarico di ferro e complicazioni
+![[Pasted image 20241020235714.png]]
+Il sovraccarico di ferro deriva da tre fattori principali:
+1. Aumento dell'assorbimento intestinale a causa dell'eritropoiesi inefficace e della ridotta epcidina.
+2. Accumulo di ferro attraverso le trasfusioni.
+3. Ferro già presente in eccesso nell'organismo a causa dell'anemia cronica.
+Questo sovraccarico ferroso, se non gestito adeguatamente, porta a danni progressivi agli organi, specialmente al cuore e al fegato, e può essere letale se non trattato in tempo.
+![[Pasted image 20241021000239.png]]
+#### Classificazioni della beta-talassemia
+![[Pasted image 20241021000252.png]]
+La beta-talassemia si presenta in diverse forme cliniche, a seconda del numero e del tipo di geni coinvolti:
+- **Beta-talassemia minor**: Una forma lieve in cui un gene beta è normale e l'altro è mutato (β0 o β+). Le persone con questa condizione conducono una vita normale, con una leggera anemia e globuli rossi più piccoli.
+- **Beta-talassemia intermedia**: Una condizione più moderata, caratterizzata da una doppia eterozigosi (ad esempio, β0/β+), con sintomi intermedi tra la forma lieve e grave.
+- **Beta-talassemia major**: La forma più grave, in cui entrambi i geni beta sono mutati (β0/β0, β+/β+ o β0/β+). I pazienti con beta-talassemia major necessitano di trasfusioni di sangue regolari per sopravvivere e, senza trattamento, la malattia può essere fatale.
+![[Pasted image 20241021000432.png]]
+##### Alfa-talassemia: più complessa a causa di 4 alleli
+![[Pasted image 20241021000514.png]]
+L'alfa-talassemia è più complessa rispetto alla beta-talassemia poiché coinvolge quattro alleli (due per ciascun gene alfa). A seconda del numero di alleli mutati, si possono avere differenti manifestazioni cliniche:
+- **Portatore silente**: Con un solo allele alfa alterato, il paziente non presenta sintomi.
+- **Alfa-talassemia minor**: Quando due alleli sono alterati, si può avere la forma meno grave, spesso asintomatica.
+- **Malattia da HbH**: Con tre alleli non funzionanti, si manifesta una condizione simile alla talassemia intermedia.
+- **Idrope fetale**: Quando tutti e quattro gli alleli sono mutati, si ha una condizione letale chiamata idrope fetale, che porta alla morte del feto se non si interviene con trasfusioni intrauterine.
+##### Differenze fra le forme cliniche
+![[Pasted image 20241021001103.png]]
+La gravità della talassemia dipende sia dal tipo di mutazione (β0 o β+), sia dal dosaggio genico (eterozigote o omozigote). Nelle forme omozigoti, il danno è molto più grave poiché non c'è produzione di beta-globina, mentre nelle forme eterozigoti c'è ancora una parziale produzione, che può mitigare i sintomi. L'eterogeneità delle mutazioni e il numero di geni coinvolti determinano la variabilità delle manifestazioni cliniche e la gravità della malattia.
+##### Conseguenze dell'eritropoiesi inefficace ed espansione del midollo
+![[Pasted image 20241021001313.png]]
+L'eritropoiesi inefficace porta anche a un'espansione del midollo osseo, in cui il corpo tenta di compensare la mancanza di globuli rossi producendo più cellule, ma queste cellule sono spesso difettose e vanno incontro a morte precoce. L'espansione del midollo può causare deformità ossee, come nel caso del cranio a "spazzola", e altre complicanze legate all'emopoiesi extra-midollare, che può verificarsi anche in altre parti del corpo.
+### Talassemia Major: aspetti genetici e clinici
+![[Pasted image 20241021002355.png]]
+Quando entrambi gli alleli della catena beta dell'emoglobina sono alterati, si è affetti da talassemia major. I genotipi associati a questa condizione possono essere beta-zero/beta-zero, beta-zero/beta-plus o beta-plus/beta-plus. Questi genotipi indicano diverse combinazioni di alterazioni genetiche, ma tutte portano alla stessa manifestazione clinica di talassemia major.
+![[Pasted image 20241021002656.png]]
+### Talassemia Minor e tratto beta-talassemico
+![[Pasted image 20241021002709.png]]
+Gli individui eterozigoti, che possiedono un solo allelo mutato (beta-plus/beta o beta-zero/beta), presentano invece la forma minore della malattia, nota come "tratto beta-talassemico". In questo caso, la condizione è clinicamente più lieve e spesso viene descritta come uno stato di portatore sano.
+### Talassemia Intermedia
+![[Pasted image 20241021002750.png]]
+Una terza forma di talassemia, detta talassemia intermedia, si colloca tra la forma major e minor. In questi casi, i livelli di emoglobina sono più bassi rispetto a una persona sana, ma non sono necessari interventi frequenti, come le trasfusioni. Tuttavia, l'anemia presente ha una gravità moderata, e i genotipi possono includere combinazioni come beta-plus/beta-plus o beta-zero/beta-plus. È interessante notare che in alcuni casi, oltre alla mutazione del gene beta, può coesistere anche una mutazione nel gene dell'alpha talassemia, che paradossalmente può migliorare l'equilibrio tra le catene alfa e beta, riducendo la gravità della malattia.
+### Importanza dell'equilibrio fra le catene Alfa e Beta
+Il danno alle cellule ematiche non deriva solo dalla mancata produzione di beta-globina, ma anche dalla produzione normale di alfa-globina, che, senza le catene beta a cui legarsi, precipita nelle cellule, causando la loro morte. Pertanto, una ridotta produzione di catene alfa, dovuta a una mutazione nel gene alpha, può ridurre questo squilibrio, migliorando il quadro clinico.
+### Prevalenza della talassemia nel mediterraneo
+La talassemia major è particolarmente comune nei paesi del Mediterraneo, come l'Italia, dove vi è una maggiore prevalenza di beta-talassemia. Ad esempio, nel nostro centro, che include un'unità specializzata in talassemia, seguiamo un gruppo di circa 50 pazienti, molti dei quali giovani, affetti da questa condizione. La talassemia è ancora frequente in regioni come la Sardegna e la Sicilia, anche a causa di una ridotta attività di prevenzione, che un tempo includeva screening scolastici per identificare i portatori sani.
+#### Diagnosi prenatale e screening
+La diagnosi prenatale è fondamentale per identificare se un feto è affetto da talassemia major. Con tecniche come l'amniocentesi o la villocentesi, è possibile rilevare il difetto genetico prima della nascita. Dal punto di vista statistico, se entrambi i genitori sono portatori, c'è una probabilità del 25% che il figlio nasca affetto da talassemia major, del 50% che sia portatore e del 25% che sia sano.
+#### Manifestazioni cliniche
+![[Pasted image 20241021002846.png]]
+L'anemia causata dalla talassemia major non si manifesta immediatamente dopo la nascita, ma emerge tra i 6 e i 9 mesi di vita, quando l'emoglobina fetale, composta da catene gamma, viene sostituita da emoglobina adulta, che richiede catene beta. Nei pazienti con talassemia major, la produzione di catene beta è assente, provocando una grave anemia che richiede trasfusioni di sangue regolari.
+#### Conseguenze della mancata trasfusione
+Se non trattati, i bambini con talassemia major sviluppano numerose complicanze, tra cui ritardo nella crescita e gravi effetti dell'anemia, come insufficiente apporto di ossigeno al cuore, cervello e muscoli. Inoltre, si possono manifestare segni caratteristici come zigomi prominenti, espansione delle ossa craniche, epatomegalia, splenomegalia e masse extraosse a livello di organi e tessuti. Le trasfusioni di sangue aiutano a compensare la mancanza di produzione di globuli rossi da parte del midollo osseo, ma non risolvono completamente i problemi della malattia.
+#### Accumulo di ferro e danno cardiaco
+Uno degli effetti collaterali più gravi delle trasfusioni è l'accumulo di ferro, che può essere tossico per il cuore, causando cardiomiopatia. Il ferro in eccesso si deposita nei cardiomiociti, danneggiando il muscolo cardiaco e portando a gravi complicanze.
+#### Chelazione del ferro e danno d'organo
+Se non vengono somministrati farmaci chelanti del ferro, che legano il ferro in eccesso e lo eliminano dall'organismo, il paziente sviluppa danni cardiaci ed epatici. Grazie ai progressi nelle terapie, oggi sono disponibili farmaci ferrochelanti anche in forma orale. In passato, i pazienti dovevano sottoporsi a infusioni sottocutanee o endovenose, procedure piuttosto impegnative da mantenere per tutta la vita. Oggi, invece, grazie a compresse chelanti, i pazienti possono eliminare il ferro in eccesso più facilmente, migliorando significativamente la loro qualità di vita e la loro aspettativa di vita, con una buona profilassi.
+#### Trapianto di midollo osseo
+L'opzione terapeutica ideale per i pazienti affetti da talassemia sarebbe il trapianto di midollo osseo, poiché questo trattamento permette di sostituire i progenitori ematici malati con quelli sani. Tuttavia, il trapianto comporta ancora rischi significativi, compresa una certa mortalità. In assenza di cure adeguate, i pazienti sviluppano complicanze ossee caratteristiche, come il "cranio a spazzola", una formazione anomala di tessuto osseo visibile tramite radiografie.
+##### Talassemia minore e rischi di procreazione
+Lo stato di portatore (talassemia minor) è piuttosto comune nella popolazione. In questo caso, un allele è mutato mentre l'altro è normale, e spesso il portatore è asintomatico. Tuttavia, una cosa a cui prestare particolare attenzione è la scelta del partner, perché se entrambi sono portatori, esiste il rischio di generare figli affetti da talassemia major. I portatori hanno globuli rossi più piccoli e possono sviluppare una lieve emolisi, ma il midollo osseo è generalmente in grado di compensare. È consigliato integrare con acido folico per aiutare il midollo nella produzione di globuli rossi.
+### Striscio di sangue e diagnosi
+In un paziente con talassemia minor, l'esame di uno striscio periferico del sangue rivela globuli rossi più piccoli e ipocromici (cioè con una ridotta quantità di emoglobina). È presente un aumento dell'emoglobina A2, dovuta alle catene delta, che rappresenta tra il 4% e l'8% (mentre normalmente è sotto il 2,5%) come fenomeno compensatorio alla ridotta produzione di catene beta. L'emoglobina fetale può essere normale o leggermente aumentata.
+### Diagnosi differenziale: talassemia o carenza di ferro
+È fondamentale non confondere lo stato di portatore sano con la carenza di ferro. La diagnosi si effettua misurando la sideremia (ferro circolante) e la ferritina (ferro di deposito). Nei portatori sani, questi valori sono normali, mentre nelle persone con carenza di ferro risultano ridotti. Questa distinzione è importante soprattutto in vista della consulenza genetica, per evitare che coppie portatrici inconsapevoli generino figli affetti da talassemia major.
+### Alfa-talassemia
+![[Pasted image 20241021003544.png]]
+L'alfa-talassemia è caratterizzata da una ridotta sintesi delle catene alfa-globiniche. Questo disordine coinvolge quattro geni, il che lo rende più complesso rispetto alla beta-talassemia. La gravità della condizione dipende dal numero di geni mancanti: se ne manca uno solo, si parla di portatore silente; se ne mancano due, si ha una condizione moderata; la mancanza di tre geni causa la sindrome dell'emoglobina H (HBH), una forma grave della malattia; la mancanza di tutti e quattro i geni porta all'idrope fetale, una condizione letale che provoca morte intrauterina.
+#### Emoglobina di Bart e HBH
+![[Pasted image 20241021112857.png]]
+Nel neonato, la mancata produzione di catene alfa porta alla formazione di tetrameri di catene gamma, formando l'emoglobina di Bart. Negli adulti, invece, i tetrameri formati dalle catene beta sono noti come emoglobina HBH. Entrambe queste varianti sono meno stabili rispetto all'emoglobina normale, e contribuiscono a una rapida distruzione dei globuli rossi.
+![[Pasted image 20241021113232.png]]
+### Cause e diagnosi dell'alfa-talassemia
+La causa più comune dell'alfa-talassemia è la delezione di uno o più geni responsabili della sintesi delle catene alfa. La gravità della malattia dipende dal numero di geni mancanti, e questo determina le manifestazioni cliniche. Nei casi più gravi, come l'idrope fetale, la mancata produzione di emoglobina alfa porta alla morte in utero se non vengono effettuate trasfusioni tempestive.
+#### Portatore silente e tratto alfa-talassemico
+![[Pasted image 20241021113321.png]]
+Il portatore silente della talassemia alfa è completamente asintomatico, non presenta alcun segno clinico evidente e non manifesta i tipici sintomi di anemia come i globuli rossi di dimensioni ridotte. Il tratto alfa-talassemico, invece, si verifica quando mancano due geni responsabili della sintesi delle catene alfa. Esistono due configurazioni genetiche che portano al tratto alfa-talassemico: alfa-alfa/meno-meno oppure alfa-meno/alfa-meno. La prima configurazione è tipica delle popolazioni asiatiche, mentre la seconda è più comune in quelle africane.
+![[Pasted image 20241021113518.png]]
+#### Rischi per i figli
+La questione diventa più complessa quando si considera la possibilità di trasmettere la malattia ai figli. Un bambino è a rischio di sviluppare la malattia dell'emoglobina H (HbH) o l'idrope fetale solo se eredita la configurazione genetica meno-meno da entrambi i genitori. Questo rischio è più elevato nelle popolazioni asiatiche, dove è più frequente la presenza di queste alterazioni genetiche.
+#### Malattia dell'emoglobina H (HbH)
+![[Pasted image 20241021114746.png]]
+La malattia dell'emoglobina H (HbH) si verifica quando mancano tre geni alfa. L'emoglobina H ha un'alta affinità per l'ossigeno, ma questo comporta una difficoltà nel rilasciare ossigeno ai tessuti, portandoli a una condizione di ipossia. Inoltre, l'HbH è particolarmente suscettibile all'ossidazione, il che provoca la sua precipitazione e il conseguente sequestro nella milza, dando luogo a un'emolisi estravascolare. Il risultato è un'anemia moderatamente grave, paragonabile alla talassemia intermedia.
+#### Idrope fetale
+![[Pasted image 20241021115207.png]]
+L'idrope fetale rappresenta una forma ancora più grave di alfa-talassemia, in cui il feto produce emoglobina di Bart, composta da quattro catene gamma. Nell'adulto, si forma invece un tetramero di catene incompatibili con la vita, poiché hanno un'elevata affinità per l'ossigeno e non riescono a rilasciarlo ai tessuti. Senza interventi, come trasfusioni intrauterine, la gravidanza non viene portata a termine. Coloro che sopravvivono a questa fase devono poi affrontare una vita di trasfusioni frequenti per mantenere livelli adeguati di emoglobina.
+#### Trattamenti e prospettive
+![[Pasted image 20241021115629.png]]
+In situazioni così gravi come l'idrope fetale o la malattia dell'HbH, il trapianto di midollo osseo è una delle opzioni terapeutiche più efficaci, poiché permette di sostituire le cellule malate con quelle sane. Tuttavia, la vita di chi è affetto da queste forme severe di alfa-talassemia è generalmente più complicata e gravosa rispetto a chi è affetto da talassemia major.

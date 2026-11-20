@@ -1,0 +1,88 @@
+# Introduzione alla bioinformatica
+La bioinformatica è una disciplina che coinvolge l'analisi di dati biologici utilizzando anche tecniche informatiche. Si veda infatti come un processo bioinformatico si distingue in due diverse fasi:
+- Informatica
+- Validazione biologica
+## Fase informatica
+Nella prima fase, ci si concentra sull'analisi informatica di dati biologici. Questo processo richiede inoltre di trovare correlazioni e pattern all'interno dei dati biologici, come studiare l'impatto del fumo sullo sviluppo fetale. Durante questa fase, useremo strumenti informatici per effettuare analisi e identificare possibili scoperte interessanti. 
+In alcuni casi, potremmo anche scoprire che le informazioni che si cercano sono in realtà già presenti nella letteratura scientifica, mentre in altri casi, potrmemo fare scoperte completamente nuove. E' importante notare che i dati biologici possono essere complessi e richiedere quindi competenze informatiche di base anche per essere affrontati. 
+## Fase di validazione biologica
+Dopo la fase informatica, passiamo invece alla fase di validazione biologica. In questa vase, valutiamo se le scoperte fatte durante l'analisi informatica hanno senso da un punto di vista biologico e medico. Alcune scoperte possono essere già note, mentre altre potrebbero ancora essere sconociute. 
+Questo processo di validazione è essenziale per determinare se una scoperta è davvero significativa e ha un impatto reale. Alcune situazioni potrebbero non avere un significato biologico, mentre altre porebbero essere soggetto di futura ricerca. 
+Il tutto si conclude poi con l'analisi di suddetti dati, in tre diversi modi:
+- Dati di espressione
+- Dati di sequenza
+- Dati di interazione biologica
+NB, tutti e tre i tipi di dati sono essenziali nell'ambito bioinformatico
+Si noti come uno degli aspetti chiave in bioinformatica sia proprio l'analisi dei dati di espressione. Questi dati ci permettono di capire ocme i vari componenti biologici interagiscano fra loro, influenzandosi reciprocamente. Questa prospettiva ci offre anche una visione più amplia del sistema biologico nel suo insieme, concentrandosi non solo su dettagli, ma anche sulle interazioni fra le diverse parti. 
+### Livelli di intervento in bioinformatica
+La bioinformatica opera a vari livelli, compreso il processo di produzione dei dati biologici. Questi dati richiedono inoltre interventi informatici in varie fasi, fra cui la produzione stessa dei dati, attività di archiviazione, indicizzazione per facilitare la ricerca e la diffusione all'internod ella comunità scientifica. 
+Tuttavia, una sfida unica nel mondo della bioinfrmatica è la gestione dei vasti quantitativi di dati biologici generati. A differenza infatti di altre scienze, molti dati biologici sono prodotti da istituti di ricerca o università e sono spesso liberamente accessibili. Questo consente allora ai ricercatori di lavorare con dati biologici significativi, che sono fondamentali per la formulazione di ipotesi e la ricerca scientifica. 
+### Dati di espressione
+Nel corso del nostro studio, ci si concentrerà sui dati di espressione, che riguardano la produzione di prodotti genetici a partire dai geni. Questi prodotti possono essere proteine o altre molecole biologiche. Nelle cellule, solo una parte dei geni viene trascritta in mRNA, il quale subisce processi di maturazione prima di essere tradotto in proteine. Non tutti i geni vengono trascritti, e i meccanismi di maturazione possono generare varianti di mRNA. 
+L'insieme di tutti i trascritti ottenuti in un certo contesto prende il nome di "trascrittoma". Il livello di produzione di proteien è strettamente regolato, e il meccanismo che controlla quante proteine di un certo tipo debbano essere prodotte è di particolare interesse nella bioinformatica. 
+Notiamo come durante l'apporondimento dei dati di espressione si andranno a esplorare diversi aspetti nei processi di trascrizione e traduzione, nonchè la complessità dei trascritti e dei meccanismi di regolazione. Questi dati ci forniranno una profonda comprensione della regolazione genica e delle dinamiche cellulari. 
+### Comprensione della regolazione dell'espressione genica
+Nel contesto della bioinformatica, la regolazione dell'espressione genica è un processo altamente complesso e delicato. Questa regolazione coinvogle numerosi fattori che agiscono anche a vari livelli epr controllare la produzione di proteine. Gli itnerventi possono verificarsi a livello dei geni stesis, impedendo la lettura, o attraverso meccanismi pre-trascrizionali e post-trascrizionali. La quantità di proteine porodotte da un gene è altamente variabile nel tempo, adattandosi alle esigenze della cellula in risposta a fattori ambientali, esterni e patologici. 
+#### Importanza dell'espressione genica
+La corretta regolazione dell'espressione genica è cruciale per il funzionamento corretto dlele cellule. Disfunzioni nell'espressione genica possono portare a numerose patologie. Molte ricerche hanno anche stabilito associazioni fra livelli anormali di espressione genica e l'insorgenza di malattie, sottolinedno quidni l'importanza di comprenderne i meccanismi. 
+#### Analisi dei dati di espressione genica
+Nel campo della bioinformatica, l'analisi dei dati di espressione genica è un processo fondamentale. L'obiettivo principale è determinare quanto un gene specifico si esprima in un campione. Questo viene spesso misurato contando il numero di trascritti associati al preciso gene, sebbene non vi sia una correlazione diretta con la quantità di proteine prodotte. 
+##### Tecniche per l'analisi dell'espressione genica
+Esistono due tecniche principali per misurare l'espressione genica:
+1. Microarray: questa tecnica coinvolge un supporto su cui sono posizionate molte celle, ognuna associata a un gene specifico. Per ogni campione da analizzare, vengono utilizzati dei segmneit di DNA complementare al trascritto del gene. Il grado di ibridazione fra il campione e il microarray fornisce informazioni sull'espressione genica. Sebbene sia più economica e veloce rispetto ad altre tecniche, è meno precisa
+2. RNA-Seq: si coinvolge qui il sequenziamento dell'RNA dei trascritti. Durante questo processo, vengono identificate le sequenze di nucleotidi di ciascun trascritto, consentendo di determinare l'origine genica. Anche se più costosa richiede tempo, offrendo elevata precisione. 
+NB, la scelta fra queste due tecniche dipende dall'analisi e dalle risorse disponibili. 
+Possiamo quindi dire che l'analisi dei dati di espressionge genica svolge un ruolo cruciale nella comprensione dei meccanismi di regolazione genica e nell'identificazione di potenziali legami fra alterazione dell'espressione genica e malattie. 
+#### Produzione e analisi di espressione genica con Microarray
+Nel processo di analisi dei dati di espressione genica, il metodo del microarray è una delle tecniche chiave utilizzate per ottenere informaizoni sulla quantità di trascritti associati a geni specifici in un campione. Questo metodo coinvolge quindi diverse fasi fondamentali. 
+##### Produzione dei microarray
+La produzione dei microarray comporta la generazione di molte copie complementari di trascritti associati a geni specifici. Per fare ciò, vengono allora estratti trascritti da un campione e successivamente deposti all'inetrno di celle su una piattaforma. Queste celle sono ancorate in modo da bloccare il DNA. 
+##### Marcatura a fluorescenza
+Per poter analizzare i trascritti in modo efficiente, è necessario marcare i campioni di RNA con marcatori fluorescenti. Questa marcatura permette di dinstiguere diversi trascritti e misurare l'intensità delle fluorescenze associate a ciascun trascritto. Ad esempio, un trascritto può essere marcato in bianco
+##### Ibridazione e scansione
+Successivamente, il campione marcato viene posto sua una superficie di vetrino. Questo vetrino contiene quindi sequenze complementari a quelle dei trascritti. Durante l'ibridazione, i trascritti si legano alle sequenze complementari sul vetrino. L'intensità del legame varia in base a quanti trascritti sono rpesenti nel campion. Un trascritto altamente espresso comporterà quidni un'ibridazione più intensa. 
+##### Scansione ottica e valutazione
+Dopo l'ibridazione, uno scanner ottico legge il vetrino e misura l'intensità delle fluorescenze associate a ciascuna cella. Qeusti dati vengono poi convertiti in valori numerici. Questi numeri rappresentano l'intensità delle fluorescneze e sono indicativi della quantità di trascritti nel campione.
+##### Sfide informatiche
+Il processo del microarray comporta sfide informatiche che devono essere affrontate. Ciò include quindi la correzione di riflessi e rifrazioni, la riduzione del rumore, normalizzazione dei dati per gestire la luminosità variabile delle celle e la valutazione della qualità dei dati. Queste sfide richiedono inoltre l'elaborazione dei dati grezzi così da ottenere risultati affidabili. 
+#### Analisi di espressione genica con microarray, un canale e due canali
+Nell'ambito dell'analisi di espressione genica tramite microarray, è importante comprendere i due approcci chiave:
+- Analisi a un canale
+- Analisi a due canali
+##### Approccio a un canale
+L'analisi a un canale coinvolge un singolo campione di RNA marcato su una sottolineatura fluorescente. Questo campinoe viene ibridato su un chip microarray, dove i trascritti si legano alle sequenze complementari. In seguito, uno scanner ottico rileva l'intensità della fluotrescenza di ciascuna cella, consentendo anche la valutazione dei livelli di espressione genica. Questo approccio è economico, ma richiede ulteirori passaggi per determinare quale gene sia associato a ciascuna cella. 
+##### Apporccio a due canali
+Nell'analisi a due canali, due campioni di RNA sono marcati con sottolineature fluorescenti diverse, ad esempio giallo e blu. Questi campioni vengono quindi ibridati insieme sullo stesso chip microarray. Come risultato, alcune celle mostreranno un colore predominante di uno dei due campioni, mentre altre potranno anche mostrare un colore misto (ad esempio verde, combinazione di giallo e blu). 
+Lo scanner ottico misurerà quindi l'intensità dei colori e il rapporto fra i deu marcatori utilizzati.
+L'approccio detto è vantaggioso perchè consente di confrontare direttamente i due campioni, rilevando le differenze evidenti nell'espressione genica fra id essi. Inoltre, è più economico poichè richiede anche un unico ciclo di marcatura e ibridazione. 
+In entrambi gli approcci, la normalizzazione dei dati è essenziale per rendere i dati confrontabili fra diversi esperimenti e per eliminare le influenze legate all'esperimento specifico. La normalzzazione è fondamentale allora per identificare quali geni siano sovraespressi o sottoregolati nei campioni studiati. 
+Ulteriore aspetto da considerare è la matrice di associazione che collega ciascuna cella a un gene specifico. Qeusta matrice rivela allora quale gene sia associato a ciascuna cella e può contenere anche celle di controllo che, invece, non sono direttamente legate a ung ene. Questa informazione risulta quindi cruciale per interpretare i risultati dell'esperimento. 
+Notiamo come l'analisi di espressione genica con microarray è uno strumento potente per studiare i profili di espressionge enica e rivelare anche le differenze fra i campioni. La scleta fra analisi a un canale e a due canali dipenderà quindi dall'obiettivo specifico dell'esperimento e dalle risorse disponibili. 
+##### Differenze fra analisi a un canale e analisi a due canali in microarray
+Nell'ambito dell'analisi di espressione genica tramite microarray, è cruciale comprendere le differenze fra l'anlisi a nu canale e quella a due canali. 
+###### Analisi a un canale
+In un'esperimento a un canale, ciascun campione è marcato con un'unica sottolineatura fluorescente e ibridato su un chip microarray. La lettura di ciascuna cella fornisce il valore assoluto delle'spressione di un gene specifico per quel campione. Ad esempio, un valore di 2 indica che il gene è espresso a livello "2" in quel campione. Questi valori sono assoluti, e non relativi rispetto ad un altro campione. 
+###### Analisi a due canali
+In un'epserimento a due canali, due campioni sono marcati con sottolineature fluorescenti diverse (ad esempio, giallo e blu) e ibridati sullo stesso chip microarray. 
+In questo caso, i dati ottenuti, sono relativi e descrivono il rapporto fra espressione dei geni nei due campioni, ma non forniscono valori assoluti. Ad esempio, se il gene 1 appare come 2, indica che è espresso due volte più rispetto all'altro campione, ma non si conosce il valore esatto dell'espressione in termini assoluti.
+Aspetto importante da considerare è che, nell'analisi a due canali, è necessario confrontare ciascun campione di un gruppo con tutti i campioni dell'altro gruppo. Questo implica allora un numero significativo di confronti quando si analizzano più campioni, rendendo questo approccio più complesso e laborioso rispetto all'analisi a un canale. 
+Nel caso di analisi a un canale, sono necessari esperimenti separati per ciascun campione, ma i risultati forniscono valori assoluti che semplificano la valutazione delle differenze fra campioni. 
+La scleta fra analisi a un canale e analisi a due canali dipenderà quindi dall'obiettivo specifico dell'esperimento e dalla complessità dei dati da analizzare. Entrambi gli approcci hanno vantaggi e svantaggi, ed è importante selezionare quello più adatto alle esigenze della ricerca. 
+### Trasformazione logaritimica in bioinformatica
+La bioinformatica è un campo multidisciplinare che utilizza dati biologici e metodi computazionali per trarre informazioni significative. Uno degli aspetti chiave in questa disciplina è la gestione dei dati relativi all'espressione genica. 
+#### Valori di espressione e loro significato
+Si inizia con la comprensione dei valori di espressione. Spesso, quando si lavora con dati di espressione genica, ci si trova ad affrontare il confronto fra due campioni. Questo confronto può essere espresso come un rapporto fra il livello di espressione del campione 1 e il livello di espressione del campione 2. Ad esempio, se il rapporto è 2, significa che il campione 1 è espresso due volte più rispetto al campione 2, mentre se è 0.5 il campione 1 è espresso solo la metà del campione 2. 
+##### Sovraespressione e sottoespressione
+Quando un gene è sovraespresso, il rapporto di espressione può essere molto alto, arrivando fino a migliaia di volte il valore del campione di riferimento. D'altra parte, quando il gene è sottoespresso, il rapporto può variare solo tra 0 e 1. Questa differenza di scala può creare problemi quando si confrontano i dati, poiché i valori sovraespressi tendono a dominare quelli sottoespressi nelle analisi statistiche.
+##### Problema della scala e soluzione logaritmica
+Per risolvere questo problema, la bioinformatica utilizza una tecnica chiamata "trasformazione logaritmica". Invece di confrontare direttamente i rappoti di espressione, si prende il logaritmo di questi rapporti. Questa operazione ha un effetto notevole: i valori sovraespressi e sottoespressi venogno ridotti a una scala simile. Inoltre, l'ordine con cui si effettuano i rapporti non influisce sul valore risultante del logaritmo, rendendo i dati confrontabili in modo coerente. 
+##### Logaritmo e la sua applicazione
+Il logaritmo viene applicato ai rapporti di espressione per rendere le scale dei dati omogenee. Ad esempio, se il rapporto tra due campioni è 1000:1, il logaritmo di questo rapporto sarà 3. Al contrario, se il rapporto è 1:1000, il logaritmo sarà -3. Questo rende i dati più gestibili e comparabili, indipendentemente dall'entità delle differenze di espressione tra i geni.
+##### Utilizzo comune della scala logaritmica
+In bioinformatica, è comune esaminare i dati di espressione genica utilizzando una scala logaritmica. Questo approccio permette di evitare problemi di scala tra i dati e di rendere più efficaci le analisi statistiche. Inoltre, consente di valutare i dati in termini di grandezza relativa, rendendo possibile il confronto tra valori espressi su scale diverse.
+##### Logaritmo e differenze di esponenti
+Quando si lavora con dati di espressione genica, è importante comprendere l'utilità della scala logaritmica. Questo approccio non solo è utile per confrontare i rapporti di espressione, ma anche per gestire le differenze fra gli esponenti dei valori. Anche quando si lavora con i valori assoluti, applicare il logaritmo può semplficiare l'analisi, consentendo di operare con ordini di grandezza anzichè valori assoluti vicini fra loro. 
+##### Problematica della scala e soluzione logaritmica
+La differenza di scala fra i dati di espressione genica può causare complifcazioni nell'analisi. Ad esempio, confrontare i valori di espressione di un gene sovraespresso con quelli di un gene sottoespresso può risultare problematico a causa della differenza di scala. Qui entra in gioco la trasformazione logaritmica: applicando il logaritmo ai rapporti di espressione, si riudcono le differenze di scala fra i dati, rendendoli più facilmente confrontabili. 
+##### Vantaggi della trasformazione logaritmica
+La trasformazione logaritmica dei dati di espressione genica è ampiamente utilizzata nella bioinformatica, specialmente quando si lavora con dati di esperimenti su microarray. Questo approccio permette di ottenere dati confrontabili e semplifica le analisi statistiche. Inoltre, rende possibile valutare i dati in termini di grandezza relativa, facilitando il confronto tra valori espressi su diverse scale.

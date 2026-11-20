@@ -1,0 +1,12 @@
+1. **Descrivi le grandezze elettriche fondamentali: tensioni e corrente e le grandezze da esse derivate: potenza istantanea e energia. Che relazione c'è fra potenza ed energia?**
+La tensione è la differenza di potenziale stante fra i due capi di un collegamento, ovvero la forza che il campo elettrico impiega per spostare una carica q da un punto A ad un punto B per unità di carica; essa si misura in Volt (V). 
+La corrente, invece, è la quantità di carica che scorre in un certo lasso di tempo t lungo la sezione di un conduttore; essa si misura in Ampère.
+La potenza istantanea è invece la rapidità con cui una componente assorbe o eroga energia: essa viene a legarsi con la corrente e la tensione attraverso la seguente relazione: $$p(t) = v(t) \cdot i(t)$$Da ciò si può quindi dire che l'energia erogata in un intervallo di tempo $\Delta t$ sarà dato dall'integrale della potenza istantanea lungo tutto il periodo, ovvero $$w(t) = \int_{t_{1}}^{t_{2}} p(t) dt = \int_{t_{1}}^{t_{2}}v(t)\cdot i(t) dt$$Ciò significa che la potenza è la rapidità con cui con cui l'energia viene scambiata (derivata dell'energia), mentre l'energia è la quantità totale trasferita in un certo intervallo di tempo (integrale della potenza). 
+2. **Elenca e descrivi gli elementi circuitali passivi di base, i loro principi fisici e le relazioni costitutive che le caratterizzano**
+Gli elementi circuitali passivi sono elementi cui assorbono, e, nel caso di induttori e condensatori, scambiano energia. Gli elementi circuitali passivi di base sono 3:
+- Induttori
+- Condensatori
+- Resistori
+Da notare è come i resistori sono elementi che si oppongono al passaggio della corrente, impedendo quindi la propagazione degli elettroni. Questi hanno come relazione costitutiva (cioè l'equazione che lega tensione e correnti) la legge di Ohm: $$V = RI$$Questa ci dice che la tensione ai capi del resistore è direttamente proporzionale alla resistenza (dipendente dalla geometria e dal materiale del resistore) e dalla resistenza che scorre nell'elemento circuitale. 
+Il condensatore, invece, è una componente caratterizzata da delle un paio di armature ai quali viene posta una differenza di potenziale: quella a potenziale maggiore andrà a caricarsi positivamente, mentre quella a potenziale minore andrà a caricarsi negativamente. Fra le due armature sia 
+4. 

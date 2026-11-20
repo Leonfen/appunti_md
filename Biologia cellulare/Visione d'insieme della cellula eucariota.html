@@ -1,0 +1,377 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Visione d'insieme della cellula eucariota</title>
+        <meta charset='utf-8'/>
+        <style>
+ .ͼ1.cm-focused {outline: 1px dotted #212121;}
+.ͼ1 {position: relative !important; box-sizing: border-box; display: flex !important; flex-direction: column;}
+.ͼ1 .cm-scroller {display: flex !important; align-items: flex-start !important; font-family: monospace; line-height: 1.4; height: 100%; overflow-x: auto; position: relative; z-index: 0;}
+.ͼ1 .cm-content[contenteditable=true] {-webkit-user-modify: read-write-plaintext-only;}
+.ͼ1 .cm-content {margin: 0; flex-grow: 2; flex-shrink: 0; display: block; white-space: pre; word-wrap: normal; box-sizing: border-box; padding: 4px 0; outline: none;}
+.ͼ1 .cm-lineWrapping {white-space: pre-wrap; white-space: break-spaces; word-break: break-word; overflow-wrap: anywhere; flex-shrink: 1;}
+.ͼ2 .cm-content {caret-color: black;}
+.ͼ3 .cm-content {caret-color: white;}
+.ͼ1 .cm-line {display: block; padding: 0 2px 0 6px;}
+.ͼ1 .cm-layer > * {position: absolute;}
+.ͼ1 .cm-layer {position: absolute; left: 0; top: 0; contain: size style;}
+.ͼ2 .cm-selectionBackground {background: #d9d9d9;}
+.ͼ3 .cm-selectionBackground {background: #222;}
+.ͼ2.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground {background: #d7d4f0;}
+.ͼ3.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground {background: #233;}
+.ͼ1 .cm-cursorLayer {pointer-events: none;}
+.ͼ1.cm-focused > .cm-scroller > .cm-cursorLayer {animation: steps(1) cm-blink 1.2s infinite;}
+@keyframes cm-blink {50% {opacity: 0;}}
+@keyframes cm-blink2 {50% {opacity: 0;}}
+.ͼ1 .cm-cursor, .ͼ1 .cm-dropCursor {border-left: 1.2px solid black; margin-left: -0.6px; pointer-events: none;}
+.ͼ1 .cm-cursor {display: none;}
+.ͼ3 .cm-cursor {border-left-color: #444;}
+.ͼ1 .cm-dropCursor {position: absolute;}
+.ͼ1.cm-focused > .cm-scroller > .cm-cursorLayer .cm-cursor {display: block;}
+.ͼ2 .cm-activeLine {background-color: #cceeff44;}
+.ͼ3 .cm-activeLine {background-color: #99eeff33;}
+.ͼ2 .cm-specialChar {color: red;}
+.ͼ3 .cm-specialChar {color: #f78;}
+.ͼ1 .cm-gutters {flex-shrink: 0; display: flex; height: 100%; box-sizing: border-box; left: 0; z-index: 200;}
+.ͼ2 .cm-gutters {background-color: #f5f5f5; color: #6c6c6c; border-right: 1px solid #ddd;}
+.ͼ3 .cm-gutters {background-color: #333338; color: #ccc;}
+.ͼ1 .cm-gutter {display: flex !important; flex-direction: column; flex-shrink: 0; box-sizing: border-box; min-height: 100%; overflow: hidden;}
+.ͼ1 .cm-gutterElement {box-sizing: border-box;}
+.ͼ1 .cm-lineNumbers .cm-gutterElement {padding: 0 3px 0 5px; min-width: 20px; text-align: right; white-space: nowrap;}
+.ͼ2 .cm-activeLineGutter {background-color: #e2f2ff;}
+.ͼ3 .cm-activeLineGutter {background-color: #222227;}
+.ͼ1 .cm-panels {box-sizing: border-box; position: sticky; left: 0; right: 0;}
+.ͼ2 .cm-panels {background-color: #f5f5f5; color: black;}
+.ͼ2 .cm-panels-top {border-bottom: 1px solid #ddd;}
+.ͼ2 .cm-panels-bottom {border-top: 1px solid #ddd;}
+.ͼ3 .cm-panels {background-color: #333338; color: white;}
+.ͼ1 .cm-tab {display: inline-block; overflow: hidden; vertical-align: bottom;}
+.ͼ1 .cm-widgetBuffer {vertical-align: text-top; height: 1em; width: 0; display: inline;}
+.ͼ1 .cm-placeholder {color: #888; display: inline-block; vertical-align: top;}
+.ͼ1 .cm-highlightSpace:before {content: attr(data-display); position: absolute; pointer-events: none; color: #888;}
+.ͼ1 .cm-highlightTab {background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="20"><path stroke="%23888" stroke-width="1" fill="none" d="M1 10H196L190 5M190 15L196 10M197 4L197 16"/></svg>'); background-size: auto 100%; background-position: right 90%; background-repeat: no-repeat;}
+.ͼ1 .cm-trailingSpace {background-color: #ff332255;}
+.ͼ1 .cm-button {vertical-align: middle; color: inherit; font-size: 70%; padding: .2em 1em; border-radius: 1px;}
+.ͼ2 .cm-button:active {background-image: linear-gradient(#b4b4b4, #d0d3d6);}
+.ͼ2 .cm-button {background-image: linear-gradient(#eff1f5, #d9d9df); border: 1px solid #888;}
+.ͼ3 .cm-button:active {background-image: linear-gradient(#111, #333);}
+.ͼ3 .cm-button {background-image: linear-gradient(#393939, #111); border: 1px solid #888;}
+.ͼ1 .cm-textfield {vertical-align: middle; color: inherit; font-size: 70%; border: 1px solid silver; padding: .2em .5em;}
+.ͼ2 .cm-textfield {background-color: white;}
+.ͼ3 .cm-textfield {border: 1px solid #555; background-color: inherit;}
+.ͼ1 .cm-foldPlaceholder {background-color: #eee; border: 1px solid #ddd; color: #888; border-radius: .2em; margin: 0 1px; padding: 0 1px; cursor: pointer;}
+.ͼ1 .cm-foldGutter span {padding: 0 1px; cursor: pointer;}
+ 
+.pandoc-plugin-error {
+    color: red;
+}
+ undefined
+</style>
+    </head>
+    <body>
+<h1 data-heading="I vari organuli">I vari organuli</h1>
+<p><img alt="Pasted image 20221119215008.png" src="Pasted image 20221119215008.png" class="internal-embed"><br>
+La cellula eucariota è formata da diverse strutture che la contraddistinguono dalla cellula procariota, esse sono definite "organuli".<br>
+Essi possono essere definiti come delle piccole porzioni di fabbriche, ognuna delle quali con un propria funzione e divisione.<br>
+Questa vera e propria "compartimentizzazione" porta infatti dei grandissimi vantaggi per la cellula:</p>
+<ol>
+<li>Creazione di un microambiente nel quale <a data-tooltip-position="top" aria-label="Gli enzimi" data-href="Gli enzimi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Gli%20enzimi.html" class="internal-link" target="_blank" rel="noopener">enzimi</a>, substrati e cofattori sono concentrati, aumentando così il numero di interazioni</li>
+<li>Controllo degli ambienti chimici: pH, concentrazione di ioni, etc. </li>
+<li>Sostanze pericolose (farmaci) sono sequestrate in organuli adeguati. </li>
+</ol>
+<h2 data-heading="La membrana plasmatica">La membrana plasmatica</h2>
+<p><img alt="Pasted image 20221119215346.png" src="Pasted image 20221119215346.png" class="internal-embed"><br>
+Esse hanno un doppio strato fosfolipidico contenente una grande quantità di proteine, alcuni carboidrati e colesterolo. </p>
+<h3 data-heading="Funzioni">Funzioni</h3>
+<ol>
+<li>Delimita esternamente la cellula separando compartimento intracellulare ed extracellulare</li>
+<li>Mantiene "l'omeostasi" (cioè l'attitudine degli organismi di conservare le proprie caratteristiche al variare delle condizioni esterne tramite meccanismi di regolazione)</li>
+<li>Regola il trasporto di sostanze</li>
+<li>Regola il trasferimento di informazioni tra ambiente intracellulare ed extracellulare</li>
+<li>Permette l'interazione fisica con le altre cellule e strutture extracellulari circostanti. </li>
+</ol>
+<h2 data-heading="Citosol">Citosol</h2>
+<p><img alt="Pasted image 20221119215706.png" src="Pasted image 20221119215706.png" class="internal-embed"><br>
+Se prima si è paragonato ogni organulo a un settore della grande fabbrica della cellula, possiamo allora dire che il "citosol" è l'ambiente che contiene tutti quanti settori. </p>
+<h3 data-heading="Struttura">Struttura</h3>
+<p>Il citosol è una sostanza semifluida che occupa metà dello spazio totale interno<br>
+Esso contiene diversi soluti come:</p>
+<ul>
+<li>Ioni inorganici</li>
+<li>Componenti elementari e precursori delle molecole organiche</li>
+<li>Carboidrati</li>
+<li>Lipidi</li>
+<li>Alta concentrazione di proteine<br>
+<img alt="Pasted image 20221119215848.png" src="Pasted image 20221119215848.png" class="internal-embed"></li>
+</ul>
+<h2 data-heading="Nucleo">Nucleo</h2>
+<p><img alt="Pasted image 20221119220619.png" src="Pasted image 20221119220619.png" class="internal-embed"></p>
+<h3 data-heading="Struttura">Struttura</h3>
+<p>Il nucleo è delimitato da una doppia membrana (<a data-tooltip-position="top" aria-label="Il nucleo cellulare e DNA > Nucleo cellulare" data-href="Il nucleo cellulare e DNA#Nucleo cellulare" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20nucleo%20cellulare%20e%20DNA.html#Nucleo%20cellulare" class="internal-link" target="_blank" rel="noopener">nucleo cellulare</a>) contenente <a data-tooltip-position="top" aria-label="Il nucleo cellulare e DNA > Pori nucleari" data-href="Il nucleo cellulare e DNA#Pori nucleari" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20nucleo%20cellulare%20e%20DNA.html#Pori%20nucleari" class="internal-link" target="_blank" rel="noopener">pori</a> quali consentono la comunicazione tra nucleo e citoplasma<br>
+Esso contiene inoltre i <a data-tooltip-position="top" aria-label="Il nucleo cellulare e DNA > Cromatina e cromosomi" data-href="Il nucleo cellulare e DNA#Cromatina e cromosomi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20nucleo%20cellulare%20e%20DNA.html#Cromatina%20e%20cromosomi" class="internal-link" target="_blank" rel="noopener">cromosomi</a>: strutture filamentose composte da DNA e proteine; queste sono solitamente presenti in coppie di numero variabile da specie a specie<br>
+Al suo interno è inoltre contenuto il "<a data-tooltip-position="top" aria-label="Il nucleo cellulare e DNA > Nucleolo" data-href="Il nucleo cellulare e DNA#Nucleolo" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20nucleo%20cellulare%20e%20DNA.html#Nucleolo" class="internal-link" target="_blank" rel="noopener">nucleolo</a>": struttura specializzata e deputata all'assemblaggio di <a data-tooltip-position="top" aria-label="Processo di traduzione > I ribosomi" data-href="Processo di traduzione#I ribosomi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Processo%20di%20traduzione.html#I%20ribosomi" class="internal-link" target="_blank" rel="noopener">ribosomi</a>, quali contengono RNA e proteine implicati nel processo di <a data-tooltip-position="top" aria-label="Processo di traduzione > Meccanismo di traduzione" data-href="Processo di traduzione#Meccanismo di traduzione" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Processo%20di%20traduzione.html#Meccanismo%20di%20traduzione" class="internal-link" target="_blank" rel="noopener">traduzione</a><br>
+Il nucleo è inoltre di posizione variabile, può infatti essere centrale o eccentrico a seconda della cellula di cui si sta parlando</p>
+<h3 data-heading="Funzione">Funzione</h3>
+<p>Il nucleo svolge un ruolo cruciale nel controlla della vita cellulare e nel suo processo di replicazione (<a data-tooltip-position="top" aria-label="Mitosi" data-href="Mitosi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Mitosi.html" class="internal-link" target="_blank" rel="noopener">mitosi</a> e <a data-tooltip-position="top" aria-label="La meiosi" data-href="La meiosi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\La%20meiosi.html" class="internal-link" target="_blank" rel="noopener">meiosi</a>): entrambe le funzioni sono infatti dipese dal DNA racchiuso al suo interno.<br>
+Quando una cellula si divide la membrana nucleare si dissolve e il DNA si condensa in cromosomi visibili, ognuno dei quali viene <a data-tooltip-position="top" aria-label="Replicazione del DNA" data-href="Replicazione del DNA" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Replicazione%20del%20DNA.html" class="internal-link" target="_blank" rel="noopener">replicato</a> per formare un coppia di cromosomi: i microtubuli alla fine si degradano e separano i membri di ogni coppia nelle due cellule figlie<br>
+<img alt="Pasted image 20221119221022.png" src="Pasted image 20221119221022.png" class="internal-embed"></p>
+<h2 data-heading="I ribosomi">I ribosomi</h2>
+<h3 data-heading="Struttura">Struttura</h3>
+<p><img alt="Pasted image 20221119221642.png" src="Pasted image 20221119221642.png" class="internal-embed"><br>
+Questi sono organelli costituiti da RNA e proteine che partecipano all'ulteriore sintesi di proteine<br>
+Cihmicamente, i ribosomi sono "ribonucleoproteine", cioè strutture costituiti da <a data-tooltip-position="top" aria-label="Acidi nucleici e lipidi > Nucleotidi" data-href="Acidi nucleici e lipidi#Nucleotidi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Acidi%20nucleici%20e%20lipidi.html#Nucleotidi" class="internal-link" target="_blank" rel="noopener">nucleotidi</a> e <a data-tooltip-position="top" aria-label="Elekiem/appunti/Biologia cellulare/Proteine" data-href="Elekiem/appunti/Biologia cellulare/Proteine" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Elekiem\appunti\Biologia%20cellulare\Proteine.html" class="internal-link" target="_blank" rel="noopener">proteine</a><br>
+I ribosomi della cellula eucariota hanno massa molecolare e dimensioni più grandi di quelli procarioti, essi hanno un coefficiente di sedimentazione pari a 80 S; sono costituiti da due subunità: </p>
+<ul>
+<li>Maggiore 60 S </li>
+<li>Minore 40 S.<br>
+<img alt="Pasted image 20221119221652.png" src="Pasted image 20221119221652.png" class="internal-embed"></li>
+</ul>
+<h3 data-heading="Locazione">Locazione</h3>
+<p>Questi possono trovarsi:</p>
+<ul>
+<li>Liberi nel citoplasma, producendo proteine che sono utilizzate nel citosol</li>
+<li>Legate al <a data-tooltip-position="top" aria-label="Il sistema delle endomembrane > Reticolo endoplasmatico" data-href="Il sistema delle endomembrane#Reticolo endoplasmatico" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20sistema%20delle%20endomembrane.html#Reticolo%20endoplasmatico" class="internal-link" target="_blank" rel="noopener">reticolo endoplasmatico</a>, qui producono proteine che sono:
+<ul>
+<li>Destinate ad essere inserite nelle membrane</li>
+<li>Destinate ad essere esportate dalla cellula (secrete)</li>
+</ul>
+</li>
+</ul>
+<h2 data-heading="Reticolo endoplasmatico (RE)">Reticolo endoplasmatico (RE)</h2>
+<p>Questo è un sistema di concamerazioni e tubuli membranosi che si estende dal nucleo a tutta la cellula<br>
+Il reticolo endoplasmatico si può dividere in:</p>
+<h3 data-heading="Reticolo endoplasmatico liscio">Reticolo endoplasmatico liscio</h3>
+<p><img alt="Pasted image 20221119221743.png" src="Pasted image 20221119221743.png" class="internal-embed"><br>
+Questo si organizza in una rete di tubuli uniti assieme e sprovvisti di ribosomi</p>
+<h4 data-heading="Funzioni">Funzioni</h4>
+<p>Le funzioni del REL riguardano principalmente la biosintesi e maturazione dei lipidi che costituiscono le membrane cellulari, oppure la sintesi degli ormoni steroidei</p>
+<h3 data-heading="Reticolo endoplasmatico rugoso:">Reticolo endoplasmatico rugoso:</h3>
+<pre><code>![[Pasted image 20221119222136.png]]
+</code><button class="copy-code-button">Copy</button></pre>
+<p>Esso è costituito da sacchi appiattiti provvisti di ribosomi e interconnessi fra loro che prendono il nome di "cisterne"</p>
+<h4 data-heading="Funzioni">Funzioni</h4>
+<p>Le funzioni principali del RER coinvolgono la biosintesi di proteine e la maturazione delle proteine e dei suoi derivati, come glicoproteine e glicolipidi destinate soprattutto all'attività secretoria oppure ai complessi di membrana della superficie cellulare e degli altri organelli</p>
+<h3 data-heading="Differenza morfologica">Differenza morfologica</h3>
+<p><img alt="Pasted image 20221119223319.png" src="Pasted image 20221119223319.png" class="internal-embed"><br>
+Si noti come le due strutture differiscono proprio dalla presenza o meno di ribosomi (puntini neri) sulla struttura.<br>
+Altro particolare degno di nota è la continuazione del RE con l'involucro nucleare, utile per l'ulteriore elaborazione delle proteine che verranno poi rilasciate nell'ambiente cellulare o soggette a maggiore lavorazione da parte dell'apparato di Golgi.</p>
+<h2 data-heading="Apparato di Golgi">Apparato di Golgi</h2>
+<p><img alt="Pasted image 20221119224035.png" src="Pasted image 20221119224035.png" class="internal-embed"><br>
+L'<a data-tooltip-position="top" aria-label="Il sistema delle endomembrane > Apparato di Golgi" data-href="Il sistema delle endomembrane#Apparato di Golgi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20sistema%20delle%20endomembrane.html#Apparato%20di%20Golgi" class="internal-link" target="_blank" rel="noopener">apparato di Golgi</a> è un organulo di composizione lipoproteica, esso è formato da cisterne membranose e appiattite, impilate una l'une sulle altre</p>
+<h3 data-heading="Funzione">Funzione</h3>
+<p>Esso svolte la funzione di apportare modifiche alle molecole che passano nelle sue cisterne (modifica infatti proteine, zuccheri e lipidi) e di immagazzinare, impacchettare e distribuire le molecole già sintetizzate in diverse regioni della cellula (come <a data-tooltip-position="top" aria-label="Struttura e funzione della membrana plasmatica" data-href="Struttura e funzione della membrana plasmatica" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Struttura%20e%20funzione%20della%20membrana%20plasmatica.html" class="internal-link" target="_blank" rel="noopener">membrana plasmatica</a> e <a data-tooltip-position="top" aria-label="Il sistema delle endomembrane > Lisosomi" data-href="Il sistema delle endomembrane#Lisosomi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20sistema%20delle%20endomembrane.html#Lisosomi" class="internal-link" target="_blank" rel="noopener">lisosomi</a>)<br>
+Le molecole vengono quindi:</p>
+<ul>
+<li>Importate secondo <a data-tooltip-position="top" aria-label="Trasporto cellulare attraverso membrane > Endocitosi" data-href="Trasporto cellulare attraverso membrane#Endocitosi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Trasporto%20cellulare%20attraverso%20membrane.html#Endocitosi" class="internal-link" target="_blank" rel="noopener">endocitosi</a></li>
+<li>Esportate secondo <a data-tooltip-position="top" aria-label="Trasporto cellulare attraverso membrane > Esocitosi" data-href="Trasporto cellulare attraverso membrane#Esocitosi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Trasporto%20cellulare%20attraverso%20membrane.html#Esocitosi" class="internal-link" target="_blank" rel="noopener">esocitosi</a><br>
+<img alt="Pasted image 20221119224434.png" src="Pasted image 20221119224434.png" class="internal-embed"></li>
+</ul>
+<h2 data-heading="Lisosomi">Lisosomi</h2>
+<p><img alt="Pasted image 20221119224459.png" src="Pasted image 20221119224459.png" class="internal-embed"><br>
+I lisosomi sono organuli con funzioni digestive, che degradano gli organelli non funzionali, le macromolecole e le particelle che la cellula assume per endocitosi.<br>
+Essi appaiono come vescicole delimitate da una singola membrana di dimensioni molto variabile<br>
+Le proteine della membrana lisosomica sono fortemente <a data-tooltip-position="top" aria-label="I Glucidi > Glicoproteine" data-href="I Glucidi#Glicoproteine" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\I%20Glucidi.html#Glicoproteine" class="internal-link" target="_blank" rel="noopener">glicosilate</a> per proteggerle dall'autodigestione proteasica<br>
+<img alt="Pasted image 20221119224632.png" src="Pasted image 20221119224632.png" class="internal-embed"></p>
+<h4 data-heading="Azione idrolitica">Azione idrolitica</h4>
+<p>I lisosomi contengono una quarantina di enzimi idrolitici di diverso tipo, tra cui quelli che degradano le proteine, gli acidi nucleici, gli oligosaccaridi e i fosfolipidi.<br>
+Hanno inoltre pH acido mantenuto dentro ai lisosomi da una pompa per H+ (protoni) alimentata ad ATP quale trasloca protoni nel lume e ne mantiene il contenuto a ph acido<br>
+<img alt="Pasted image 20221119224811.png" src="Pasted image 20221119224811.png" class="internal-embed"></p>
+<h2 data-heading="Mitocondri">Mitocondri</h2>
+<p><img alt="Pasted image 20221119224830.png" src="Pasted image 20221119224830.png" class="internal-embed"><br>
+I <a data-tooltip-position="top" aria-label="Il mitocondrio" data-href="Il mitocondrio" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20mitocondrio.html" class="internal-link" target="_blank" rel="noopener">mitocondri</a> sono organelli delimitati da due memrbane, una esterna e una interna racchiudente una matrice che si ripiega formando delle creste<br>
+<img alt="Pasted image 20221119232030.png" src="Pasted image 20221119232030.png" class="internal-embed"></p>
+<h3 data-heading="Funzioni">Funzioni</h3>
+<p>In essi avviene la <a data-tooltip-position="top" aria-label="Il mitocondrio > Resa complessiva della respirazione cellulare" data-href="Il mitocondrio#Resa complessiva della respirazione cellulare" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20mitocondrio.html#Resa%20complessiva%20della%20respirazione%20cellulare" class="internal-link" target="_blank" rel="noopener">respirazione cellulare</a>, con cui sono in grado di produrre grandi quantità di energia sotto forma di molecole di "Adenosina Trifosfato" (meglio conosciuta come ATP).<br>
+In Particolar modo carboidrati, amminoacidi e acidi grassi introdotti come alimento dentro le cellule vengono ossidati fino a CO2 e H2O in ATP. </p>
+<h2 data-heading="Perossisomi">Perossisomi</h2>
+<p><img alt="Pasted image 20221119232349.png" src="Pasted image 20221119232349.png" class="internal-embed"><br>
+I <a data-tooltip-position="top" aria-label="Il sistema delle endomembrane > Perossisomi" data-href="Il sistema delle endomembrane#Perossisomi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20sistema%20delle%20endomembrane.html#Perossisomi" class="internal-link" target="_blank" rel="noopener">perossisomi</a> sono organelli cellulari di forma generalmente sfeirca, ma possono anche asssumere strutture bastoncellari<br>
+Posseggono inoltre una matrice perossisomiale contenente materiale amorfo e un reticolo cristallino che nei mammiferi è composto di urato ossidasi.<br>
+<img alt="Pasted image 20221119232551.png" src="Pasted image 20221119232551.png" class="internal-embed"></p>
+<h3 data-heading="Funzione">Funzione</h3>
+<p>I perossisomi contengono inoltre sistemi enzimatici che determinano il trasferimento di atomi di H2 da vari substrati all'O2, per formare H2O2 (acqua ossigenata).<br>
+Tali enzimi intervengono nella degradazione di molecole complesse (detossificazione dell'alcol etilico). </p>
+<h2 data-heading="Citoscheletro.">Citoscheletro.</h2>
+<p><img alt="Pasted image 20221119232617.png" src="Pasted image 20221119232617.png" class="internal-embed"><br>
+La struttura è costituita da una rete intricata di filamenti proteici che si estende per tutto il citoplasma.<br>
+I tre principali componenti sono: </p>
+<ul>
+<li><a data-tooltip-position="top" aria-label="Il citoscheletro > Filamenti di actina, o microfilamenti" data-href="Il citoscheletro#Filamenti di actina, o microfilamenti" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20citoscheletro.html#Filamenti%20di%20actina,%20o%20microfilamenti" class="internal-link" target="_blank" rel="noopener">Filamenti di actina, o microfilamenti</a> (i più piccoli)</li>
+<li><a data-tooltip-position="top" aria-label="Il citoscheletro > Filamenti intermedi" data-href="Il citoscheletro#Filamenti intermedi" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20citoscheletro.html#Filamenti%20intermedi" class="internal-link" target="_blank" rel="noopener">Filamenti intermedi</a> </li>
+<li><a data-tooltip-position="top" aria-label="Il citoscheletro > Microtubuli" data-href="Il citoscheletro#Microtubuli" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\Il%20citoscheletro.html#Microtubuli" class="internal-link" target="_blank" rel="noopener">Microtubuli</a> (i più grandi)<br>
+NB, è possibile differenziare i 3 diversi filamenti con colorazioni specifiche<br>
+<img alt="Pasted image 20221119234315.png" src="Pasted image 20221119234315.png" class="internal-embed"></li>
+</ul>
+<h3 data-heading="Funzioni">Funzioni</h3>
+<p>L'intreccio di queste 3 componenti fornisce alla cellula la capacità di:</p>
+<ul>
+<li>Adottare varie forme</li>
+<li>Organizzare i numerosi compartimenti interni</li>
+<li>Interagire meccanicamente con l'ambiente</li>
+<li>Muoversi in maniera coordinata</li>
+</ul>
+<h1 data-heading="La chimica della cellula">La chimica della cellula</h1>
+<p>La struttura e le funzioni cellulari si possono capire solo se si descrive la struttura da un punto di vista molecolare e se si esprimono le funzioni in termini di reazioni chimiche che avvengono al suo interno. </p>
+<h2 data-heading="Legami fra atomi">Legami fra atomi</h2>
+<p>Gli atomi tendono a legarsi spontaneamente fra loro quando questo processo permette loro di raggiungere una condizione a maggiore stabilità energetica (cioè se passano a uno stato a maggiore energia a minore energia potenziale).<br>
+Questo legame chimico coinvolge gli elettroni periferici, cioè gli "elettroni di valenza".<br>
+Si può classificare il legame in due categorie: </p>
+<ul>
+<li>Covalente, assimilabile a legame intramolecolare (che definiscono la struttura della molecola) per piccole molecole organiche</li>
+<li>Non covalente, assimilabile a interazioni intermolecolari (fra più molecole) per piccole molecole<br>
+La stabilità di una molecola è quindi normalmente espressa in "energia di legame", cioè la quantità di energia necessaria per rompere una mole, cioè un numero di Avogadro di questi atomi.<br>
+<img alt="Pasted image 20221119235553.png" src="Pasted image 20221119235553.png" class="internal-embed"><br>
+Da notare è come i legami covalenti abbiano energia legame maggiore rispetto alle altre. </li>
+</ul>
+<h3 data-heading="Legami non covalenti">Legami non covalenti</h3>
+<p>Essi possono dividersi in:</p>
+<ul>
+<li><a data-href="#Legami ionici" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\index.html#Legami%20ionici" class="internal-link" target="_blank" rel="noopener">Legami ionici</a>, derivanti dall'attrazione elettrostatica fra gruppi di opposta carica elettrica</li>
+<li><a data-href="#Legami a idrogeno" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\index.html#Legami%20a%20idrogeno" class="internal-link" target="_blank" rel="noopener">Legami a idrogeno</a>, che si creano per la debole condivisione di una coppia di elettroni tra un atomo di idrogeno e un altro atomo</li>
+<li>Interazione di van der Waals: deboli interazione che si trovano in tutte le molecole; queste sono il risultato di attrazioni dipolo-dipolo, cioè attrazioni elettrostatiche tra i poli opposti di due molecole che si formano a causa di una transiente disomogeneità degli elettroni di una molecola</li>
+</ul>
+<h4 data-heading="Legami ionici">Legami ionici</h4>
+<p>Questi si formano fra le cariche elettriche di un catione (positivo) e un anione (negativo); un esempio è il legame proteina - DNA; questo si forma tra atomi di azoto della proteina (positivi) e atomi di ossigeno del DNA (negativi)</p>
+<h4 data-heading="Legami a idrogeno">Legami a idrogeno</h4>
+<p><img alt="Pasted image 20221120000740.png" src="Pasted image 20221120000740.png" class="internal-embed"><br>
+Il legame a idrogeno si ofrma tra un atomo elettronegativo come azoto o ossigeno, facente parte di una molecola e che presenta una parziale carica negativa, e un atomo di idrogeno che presenta una carica positiva<br>
+Esso è più debole del legame ionico e di quello covalente, anche se è il tipo più forte di interazione intermolecolare</p>
+<h2 data-heading="I cinque principi fondamentali della chimica alla base della biologia molecolare">I cinque principi fondamentali della chimica alla base della biologia molecolare</h2>
+<ol>
+<li>L'importanza del carbonio</li>
+<li>L'importanza dell'acqua, che, date le sue caratteristiche, risulta essere il solvente universale per gli esseri viventi</li>
+<li>L'importanza delle membrane selettivamente permeabili</li>
+<li>L'importanza delle sintesi che comportano la polimerizzazione i piccole molecole</li>
+<li>L'importanza dell'auto-assemblaggio. </li>
+</ol>
+<h3 data-heading="L'importanza del carbonio">L'importanza del carbonio</h3>
+<h4 data-heading="Stabilità">Stabilità</h4>
+<p>Questo è l'atomo più importante delle molecole biologiche.<br>
+L'atomo è infatti stabile, avendo come caratteristiche:</p>
+<ul>
+<li>Valenza 4: essa è la capacità degli atomi di combinarsi con altri atomi; questa esprime quindi il numero di elettroni che un atomo deve guadagnare, perdere, o mettere in comune quando forma legami con gli altri atomi per arrivare al suo ottetto di stabilità.<br>
+Questa valenza 4 significa allora che l'orbitale più esterno manca di 4 elettroni per arrivare al suo completo riempimento<br>
+<img alt="Pasted image 20221119235052.png" src="Pasted image 20221119235052.png" class="internal-embed"></li>
+<li>Tendenza a creare legami covalenti (i legami più forti, dove si condividono elettroni fra elementi), in genere con Ossigeno, Idrogeno e Azoto.<br>
+NB, i composti più stabili hanno il carbonio legato covalentemente con 4 atomi, possono però anche essere condivise da una a tre coppie di elettroni.<br>
+<img alt="Pasted image 20221119235114.png" src="Pasted image 20221119235114.png" class="internal-embed"></li>
+</ul>
+<h4 data-heading="Variabilità">Variabilità</h4>
+<p>Da notare è come il carbonio sia in grado di formare tantissime molecole diverse, un esempio di questi sono gli "idrocarburi", diffusi in biologia perchè insolubili in acqua.<br>
+Non per caso l'interno di ogni membrane è ricca di code di idrocarburi, quali ne conferiscono i caratteri idrofobi necessari per la semipermeabilità. </p>
+<h5 data-heading="Gruppi funzionali">Gruppi funzionali</h5>
+<p><img alt="Pasted image 20221120001118.png" src="Pasted image 20221120001118.png" class="internal-embed"><br>
+E' proprio la possibilità di poter legarsi a diversi atomi a conferire la variabilità all'atomo di carbonio, questo è infatti in grado di formare diversi gurppi funzionali formati da atomi come idrogeno, ossigeno, azoto, fosforo e zolfo che  conferiscono particolare caratteristiche alla molecola finale. </p>
+<h5 data-heading="Stereoisomeria">Stereoisomeria</h5>
+<p>Un atomo di carbonio con quattro differenti gruppi è definito "asimmetrico".<br>
+Quando si hanno 4 atomi, o gruppi differenti ai quattro vertici di un tetraedro, sono possibili due configurazioni spaziali differenti: questi hanno infatti stessa formula di struttura, ma sono l'immagine speculare dell'altra (non sono cioè sovrapponibili).<br>
+Le due particolari forme vengono definite "enantiomeri" e si distinguono dalla rotazione che compiono rispetto al piano della luce polarizzata.<br>
+<img alt="Pasted image 20221120001343.png" src="Pasted image 20221120001343.png" class="internal-embed"><br>
+NB, alcuni stereoisomeri sono più presenti nelle membrane biologiche di altri perchè più energicamente portati, un esempio è data dall'alanina, quale è presente solo in forma di L-alanina. </p>
+<h3 data-heading="L'importanza dell'acqua">L'importanza dell'acqua</h3>
+<p>L'acqua è importante perchè:</p>
+<ul>
+<li>Le molecole dell'acqua sono polari</li>
+<li>Le molecole dell'acqua sono coesive</li>
+<li>L'acqua ha una elevata capacità di stabilizzare la temperatura</li>
+<li>L'acqua è un eccellente solvente</li>
+</ul>
+<h4 data-heading="Le molecole dell'acqua sono polari">Le molecole dell'acqua sono polari</h4>
+<p>All'atomo di ossigeno servono due elettroni per raggiungere l'ottetto, mentre all'atomo di idrogeno ne serve uno solo.<br>
+Visto che l'ossigeno ha elettronegatività maggiore rispetto l'idrogeno questo assume una parziale carica negativa, lasciando l'idrogeno con parziale carica positiva.<br>
+La particolare angolazione crea allora questa distribuzione ineguale degli elettroni che crea così questa "polarità" da una parte all'altra della molecola<br>
+<img alt="Pasted image 20221120001759.png" src="Pasted image 20221120001759.png" class="internal-embed"></p>
+<h3 data-heading="Le molecole dell'acqua sono coesive.">Le molecole dell'acqua sono coesive.</h3>
+<p>I legami idrogeno vengono continueamente rotti e ricostituiti; questo così spiega il fenomeno della tensione superficiale e l'elevato punto di ebollizione<br>
+<img alt="Pasted image 20221120001958.png" src="Pasted image 20221120001958.png" class="internal-embed"></p>
+<h3 data-heading="L'acqua ha una elevata capacità di stabilizzare la temperatura">L'acqua ha una elevata capacità di stabilizzare la temperatura</h3>
+<p>L'acqua ha un calore specifico molto superiore a quello di altri liquidi, visot la presenza dei legami idrogeno che stabilizzano la moleola; in questo modo l'acqua tampona il riscaldamento provocato dall'energia liberata dalle numerose reazioni metaboliche della cellula.<br>
+L'acqua possiede anche un'elevato calore di evaporazione, per questo è anche componente principale del sudore e quindi anche della nostra termoregolazione.</p>
+<h3 data-heading="L'acqua è un eccellente solvente">L'acqua è un eccellente solvente</h3>
+<p>Molte molecole cellulari sono soluti idrofilici, e quindi interagiscono con l'acqua esattamente come fanni gli ioni.<br>
+Un esempio è il cloruro di sodio: quando il sale si scioglie gli atomi di ossigeno, carichi negativamente, si associano con gli ioni sodio positivi; gli atomi di idrogeno carichi positivamente si associano invece con gli ioni cloruro carichi negativamente.<br>
+Da notare è come le molecole apolari sono idrofobiche e tendono allora a distruggere i legami a idrogeno.<br>
+Queste in mezzo acquoso tendono allora ad aggregarsi fra loro così da ridurre l'esposizione a molecole d'acqua circostanti (proprietà principale delle membrane biologiche).<br>
+<img alt="Pasted image 20221120002451.png" src="Pasted image 20221120002451.png" class="internal-embed"></p>
+<h3 data-heading="L'importanza delle membrane selettivamente permeabili">L'importanza delle membrane selettivamente permeabili</h3>
+<p>Ogni cellula necessita di un sistema di barriere fisiche che delimiti il materiale esterno da quello interno e che sia impermeabile alla maggior parte delle molecole e ioni presenti nelle cellule o nell'ambiente<br>
+D'altra parte la barriera non può essere completamente impermeabile, ma deve consentire lo scambio tra la cellula e l'ambiente circostante</p>
+<h4 data-heading="La natura anfipatica dei fosfolipidi di membrana">La natura anfipatica dei fosfolipidi di membrana</h4>
+<p><img alt="Pasted image 20221120190446.png" src="Pasted image 20221120190446.png" class="internal-embed"><br>
+Un fosfolipidi è costituito da due code apolari e da una testa polare.<br>
+Le code apolari sono costituite dalle catene idrocarburiche<br>
+La polarità della testa dipende invece dal gruppo fosfato carico negativamente legato a un gruppo carico positivamente<br>
+Nell'immagine si può vedere che il gruppo positivo è dato dalla "Entalonammina", cioè da un gruppo amminico</p>
+<h4 data-heading="Il doppio strato fosfolipidico è alla base della struttura d membrana">Il doppio strato fosfolipidico è alla base della struttura d membrana</h4>
+<p><img alt="Pasted image 20221120190545.png" src="Pasted image 20221120190545.png" class="internal-embed"></p>
+<h4 data-heading="Le membrane sono selettivamente permeabili">Le membrane sono selettivamente permeabili</h4>
+<p>A causa della regione interna idrofobica una membrana è molto permeabile alle sostanze non polari, ed è piuttosto impermeabile alle molecole polari e agli ioni.<br>
+Non per caso molecole piccole come ossigeno, anidride carbonica o urea si diffondono rapidamente<br>
+Gli ioni, anche se di piccole dimensioni, non possono invece passare vista la loro alta carica e l'alone di idratazione<br>
+Gli scambi ionici sono infatti dati da specifiche proteine di membrana che ne consentono così il passaggio</p>
+<h3 data-heading="L'importanza delle sintesi che comportano le polimerizzazioni di piccole molecole">L'importanza delle sintesi che comportano le polimerizzazioni di piccole molecole</h3>
+<p>La maggior parte delle strutture cellulari è costituita da polimeri lineari dette "macromolecole":</p>
+<ul>
+<li>Proteine</li>
+<li>Acidi nucleici</li>
+<li>Polisaccaridi</li>
+<li>Lipidi, questi differiscono dalle altre per il modo in cui vengono sintetizzati.<br>
+Ricordiamo come in biologia vi sia una vera e propria struttura gerarchica, secondo la la quale viene, in ordine</li>
+<li>Piccole molecole organiche</li>
+<li>Macromolecole</li>
+<li>Strutture sopra-molecolari (come membrana plasmatica, cromosomi)</li>
+<li>Organuli e altre strutture </li>
+<li>Cellula<br>
+<img alt="Pasted image 20221120191023.png" src="Pasted image 20221120191023.png" class="internal-embed"><br>
+Da qui capiamo allora come la sintesi delle macromolecole biologiche sia essenziale alla costruzione della cellula.<br>
+Queste vanno quindi a originarsi da semplici precursori inorganici che, reagendo attraverso alcuni processi, formano piccole molecole organiche utilizzante nella sintesi delle macromolecole.<br>
+<img alt="Pasted image 20221120191153.png" src="Pasted image 20221120191153.png" class="internal-embed"></li>
+</ul>
+<h4 data-heading="Divisione delle macromolecole">Divisione delle macromolecole</h4>
+<p><img alt="Pasted image 20221120191210.png" src="Pasted image 20221120191210.png" class="internal-embed"><br>
+Le macromolecole "informazionali" differiscono dalle altre perchè l'ordine dei diversi tipi di unità dai quali sono costituiti non è casuale, anzi, è indispensabile per la loro funzione (una diversa disposizione potrebbe causare un cambiamento di forma nella proteina, o un cambiamento di trascrizione nel DNA).<br>
+I polisaccaridi si vede invece che possono essere deputati al deposito o alla struttura, a seconda della loro funzione; un esempio ci viene dato nella seguente immagine<br>
+<img alt="Pasted image 20221120191411.png" src="Pasted image 20221120191411.png" class="internal-embed"></p>
+<h4 data-heading="Principi di polimerizzazione">Principi di polimerizzazione</h4>
+<ul>
+<li>Le macromolecole sono formate da molecole più piccole dette "monomeri". </li>
+<li>L'aggiunta di più monomeri alla catena polimerica è data dall'eliminazione di una molecola d'acqua secondo reazione di condensazione</li>
+<li>Le unità monomeriche devono essere presenti in forma attivata</li>
+<li>Per attivare un'unità monomerica è richiesta una specifica proteina di trasporto</li>
+<li>Per accoppiare un monomero a una proteina di trasporto è necessaria energia, fornita dall'ATP. </li>
+<li>Le macromolecole hanno una direzionalità. infatti i due estremi della catena tendono a essere chimicamente differenti fra loro.<br>
+<img alt="Pasted image 20221120191648.png" src="Pasted image 20221120191648.png" class="internal-embed"></li>
+</ul>
+<h3 data-heading="L'importanza dell'autoassemblaggio">L'importanza dell'autoassemblaggio</h3>
+<p>Una volta che le macromolecole sono sintetizzate all'interno della cellula, il loro organizzarsi in strutture più complesse avviene spontanemaente senza ulteriore aggiunta di energia o di informazioni.<br>
+Un esempio è dato dall'avvolgimento spontaneo di un polipeptide. Il prodotto di una reazione di polimerizzazione degli amminoacidi è un polipeptide che, per essere funzionale, si auto-assembla avvolgendosi a formare l'unica struttura tridimensionale necessaria per l'attività biologica.<br>
+<img alt="Pasted image 20221120192045.png" src="Pasted image 20221120192045.png" class="internal-embed"><br>
+L'esperimento di Anfisen dimostra proprio questo concetto: si è posto un polipeptide in ambiente denaturante, distruggendo così la sua struttura funzionale. Si è quindi messo di nuovo in ambiente rinaturante: qui il polipeptide ha di nuovo assunto la sua originaria configurazione<br>
+<img alt="Pasted image 20221120192103.png" src="Pasted image 20221120192103.png" class="internal-embed"></p>
+<h4 data-heading="Auto-assemblaggio assistito">Auto-assemblaggio assistito</h4>
+<p>Altri polipeptidi hanno però bisogno dell'aiuto di proteine pre-esistenti chiamate "chaperone molecolari".<br>
+Esse funzionano inoltre legandosi a specifiche caratteristiche strutturali, che sono disponibili durante le prime fasi dell'assemblaggio, inibendo i processi di assemblaggio improduttivi che porterebbero a strutture errate.<br>
+<img alt="Pasted image 20221120192234.png" src="Pasted image 20221120192234.png" class="internal-embed"><br>
+Le proteine chaperon si legano a catene appena sintetizzate o parzialmente ripiegate, permettendo loro di ripiegarsi nel modo più favorevole dal punto di vista energetico.<br>
+L'associazione delle proteine chaperon richiede un apporto energetico derivante dall'ATP. </p>
+<h4 data-heading="Altre proteine chaperon">Altre proteine chaperon</h4>
+<p><img alt="Pasted image 20221120192337.png" src="Pasted image 20221120192337.png" class="internal-embed"><br>
+Altre proteine chaperon hanno anche forma di camera chiusa in cui una catena polipeptidica appena sintetizzata si chiude per ripiegarsi in condizioni favorevoli.<br>
+Questo sistema richiede sempre energia derivante dall'ATP, principalmente per il cappuccio quale deve sigillare la camera.</p>
+<h4 data-heading="Diversi tipi di autoassemblaggio">Diversi tipi di autoassemblaggio</h4>
+<p>Questo può avvenire però anche fra strutture cellulari e macromolecole diverse dalle proteine, un sempio è proprio dato dai ribosomi. </p>
+<h4 data-heading="Interazioni importanti per il ripiegamento proteico">Interazioni importanti per il ripiegamento proteico</h4>
+<p>Queste interazioni includono sia legami covalenti che non covalenti:</p>
+<ul>
+<li>Covalenti: legami a ponti di-solfuro che si creano fra gruppi sulfidrici liberi appartenenti a determinati amminoacidi come la cisteina</li>
+<li>Non covalenti:
+<ul>
+<li>Interazioni elettrostatiche (<a data-href="#Legami ionici" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\index.html#Legami%20ionici" class="internal-link" target="_blank" rel="noopener">Legami ionici</a>)</li>
+<li><a data-href="#Legami a idrogeno" href="C:\Users\zuzup\Desktop\cartelle\appunti università\Elekiem\appunti\Biologia cellulare\index.html#Legami%20a%20idrogeno" class="internal-link" target="_blank" rel="noopener">Legami a idrogeno</a></li>
+<li>Interazioni idrofobiche: tendenza di gruppi apolari ad associarsi così da ridurre la superficie a contatto con l'acqua</li>
+<li>Interazioni di Wan Der Waals: interazioni tra coppie di atomi dovute ai transitori poli che si vengono a creare per la diseguale condivisione di elettroni (dipoli)</li>
+</ul>
+</li>
+</ul>
+    </body>
+</html>

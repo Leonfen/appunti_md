@@ -1,0 +1,13 @@
+![[Verissima lezione bionformatica 1]] $\forall$ 
+![[Verissima lezione bioinformatica 2]]
+![[Verissima lezione 3]]
+![[verissima lezione 4]]
+![[Verissima lezione 5]]
+![[verissima lezione 6]]
+![[Verissima lezione 7]]
+![[verissima lezione 8]]
+![[Verissima lezione 9]]
+![[Verissima lezione 10]]
+![[Verissima lezione 11]]
+![[Versissima lezione 13]]
+![[Verissima lezione 14]]

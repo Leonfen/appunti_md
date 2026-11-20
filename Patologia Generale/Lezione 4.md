@@ -1,0 +1,61 @@
+# Sistema immunitario e patologie ad esso associate
+![[Pasted image 20240324192319.png]]
+Il sistema immunitario è in grado di distinguere fra ciò che appartiene al corpo (self) e ciò che è estraneo (non-self). 
+Durante la loro mutazione, sia i linfociti T e B che potenzialmente potrebbero reagire contro il self vengono eliminati. 
+Alcuni linfociti diventano adrenergici, rimanendo così inattivi. In alcune condizioni patologiche, come il daibete di tipo 1, si riscontrano similitudini fra ptorine virali e proteine self, incluso l'insulina. 
+Questa somiglianza può portare anche alla rispsota immunitaria contro entrambi i tipi di proteine, causando così un'incapacità nel distinguere il self dal non-self. Questo può essere dovuto anche a meccanismi di perdita di tolleranza immunitaria sia centrale che periferica. 
+Il diabete di tipo 1 si manifesta tipicamente in età precoce, il che suggerisce un possibile ruolo di fattori ambientali come il latte vaccino, che contiene proteine simili all'insulina. 
+Uno studio ha suggerito anche un aumento del rischio di diabete di tipo 1 nei bambini esposti al latte vaccino prima dell'anno di età, probabilmente a causa di una reazione immunitaria contro le similitudini fra porteine presenti nel latte e proteine self. 
+![[Pasted image 20240324192823.png]]
+![[Pasted image 20240324192829.png]]
+## Ruolo del sistema immunitario nell'infanzia e nelle patologie intestinali. 
+Durante il primo anno di vita, i bambini hanno un sistema immunitario immaturo, i,l che li rende ulnerabilia  diverse patologie, fra cui le malattie intestinali come la celiachia. La maturazione del sistema intestinale è strettamente correlata anche al sistema immunitario, e una scarsa maturazione può predisporre anche a malattie ottimali. La celiachia, spesso diagnosticata nell'infanzia, è una delle condizioni in cui la maturazione intestinale influisce sul sistema immunitario. 
+## Importanza dei mitocondri e processi biochimici
+![[Pasted image 20240324193109.png]]
+I mitocondri sono organelli cruciali all'interno delle cellule, dotati in un proprio DNA e responsabili della produzione di energia sotto forma di ATP. Questi organelli, con le loro doppie membrane, forniscono energia necessarie per le funzioni vitali delle cellule. L'ATP è essenziale anche per il funzionamento dei trasportatori di ioni come sodio, potassio e calcio. I mitocondri sono pertanto centrali nei processi biochimici che avvengono all'inetrno delle cellule, indipendentemente dal tipo di cellula. 
+### Conclusioni e approfondimenti sulle patologie immunitarie
+Le patologie associate al sistema immunitario, in particolare l'ipossia, rappresentano una sfida comune e significativa. Tutto questo comprende anche i processi patologici che coinvolgono il sistema immunitario che richiede un'analisi approfondiat delle sue componenti cellulari, fra cui i mitocondri, che svolgono un ruolo cruciale nella produzione di energia e nei processi biochimici fondamentali. 
+### Ruolo del calcio e mitocondri nelle alterazioni cellulari
+Il mantenimento di bassi livelli di calcio all'interno della cellula è cruciale per prevenire i danni cellulari. L'aumento dei livelli di calcio può attivare diversi enzimi, come le fosfolipasi e le proteasi, che possono anche causare digestione dei fosfolipidi e proteine presenti nella membrana cellulare. Questo può protare anche alla distruzione della membrana stessa. Inoltre, l'aumento del calcio intracellulare, soprattutto causato da mitocondri, può superare il punto critico oltre il quale la cellula non può più compensare questa accumulazione, protando a danni irreversibili. 
+#### Ruolo dei mitocondri e produzione di ATP
+![[Pasted image 20240324193525.png]]
+I mitocondri svolgono un ruolo fondamentale nella respirazione cellulare, convertendo l'ossigeno in ATP, la principale fonte di energia per la cellula. Durante questo processo, si producono anche specie reattive all'ossigeno (ROS), che devono essere regolate per evitare danni cellulari. Quando i mitocondri funzionano correttamente, la produzione di ROS è bilanciata e le psecie reattive vengono eliminate. Tuttavia, in assenza di ossigeno, la cellula può ancora produrre energia tramite la glicolisi, sebbene in quantità inferiore rispetto alla respirazione mitocondriale. 
+#### Compensazione energetica tramite glicolisi e produzione di acido lattico
+In situazioni di stress cellulare, come l'ischemia, i mitocondri possono subire danni, portando a una riduzione della respirazione mitocondriale e quindi alla diminuzione della produzione di aTP. Di conseguenza, la cellula attiva la glicolisi per generare energia in modo più rapido, sebbene meno efficiente rispetto invece alla respirazione mitocondriale. Questo processo prota alla produzione di acido lattico, che abbassa il pH intracellulare e può causare anche danni al DNA e attivare enzimi nocivi. 
+#### Effetti sull'equilibrio ionico e membrana cellulare
+L'aumento dell'acido lattico e conseguente abbassamento del pH intracellulare possono influenzare l'equilibrio ionico della cellula, compromettendo il funzionamento delle pompe ioniche, come la pompa sodio-potassio, che norlamlente mantieen bassi i livelli di sodio e alti i livelli di potassio all'interno della cellula. 
+Questo squilibrio porta a un aumento dell'accumulo di sodio e alla fuoriuscita di potassio, causando anche un rigonfiamento osmotico della cellula e danni alla membrana cellulare. 
+#### Alterazioni a livello subcellulare e ruolo di calcio
+![[Pasted image 20240324193835.png]]
+Le alterazioni dell'equilibrio ionico possono interessare anche altri organelli cellulari, come reticolo endoplasmatico e mitocondri stessi. Il calcio intracellulare aumentando può influenzare direttamente la funzione dei mitocondri, causando allora il passaggio di calcio attraverso i canali mitocondriali e compromettendo la funzione della memrbana. Questi cambiamenti subcellulari possono anche protare a danni irreparabili e alla morte cellulare. 
+![[Pasted image 20240324194129.png]]
+#### Disfunzione dei canali del calcio e accumulo intracellulare
+Durante lo sviluppo di un danno ecllulare, l'aumento della concentrazione di calcio intracellulare può superare anche la capacità dei canali dei canali ionici di mantenere gradienti di concentrazione. Questo significa che i canali non riescono più a distinguere fra le concentrazione di calcio nel citoplasma e nella matrice mitocondriale, protando a un accumulo eccessivo di calcio in entrambe le regioni. Questo fenomeno aggraverebbe ulteriromente la fosforilazione ossidativa e la produzione di ATP, causando così danni alle membrane cellulari e contribuendo al punto di non ritorno del dnano irreversibile. 
+#### Effetti sull'equilibrio ionico e rigonfiamento osmotico
+L'aumento della concentrazione di calcio contribuisce anche all'ingresso di sodio e acqua enlla cellula, protando a rigonfiamento osmotico. Questo rigonfiamento può danneggiare anche il reticolo endoplasmatico, dove sono localizzati i ribosomi coinvolti nella sintesi proteica. Il rigonfiamento del reticolo prota al distacco dei ribosomi e alla compromissione della sintesi proteica, aggravando ulteriormnte la situazione enrgetica della cellula. 
+#### Alterazioni cellulari irreversibili e danno estremo
+L'accumulo di calcio e il rigoinfiamento osmotico possono portare a un danno irreversibile alle membrane cellulari, inclusa la membrana plasmatica e le membrane mitocondriali. Questo danneggio estremo può acusare edema cellulare e compromettere gravemente la funzionalità cellulare. Inoltre, il danno alle membrane può anche influenzare la sintesi di nuovi lipidi e proteine, perchè la cellula non dispone più dell'energia necessaria per questi processi. 
+#### Progressione verso l'irreversibilità del danno cellulare
+Nella fase di danno cellulare irreversibile, la cellula subisce un aumento del volume e delle estroflessioni della membrana, come evidenziato nell'immagine del rigonfiamento cellulare. Questo fenomeno indica anche una compromissione strutturale della cellula, che non può essere riparata facilmente. Anche il reticolo endoplasmatico e i mitocondri mostrano segni di gonfiore e alteraizone strutturale, suggerendo allora un'ulteriore compromissione delle funzioni cellulari
+#### Alterazione del potenziale di membrana mitocondriale e formazione dei pori
+L'accumulo di calcio nella matrice mitocondriale prota ad alterazione del potenziale di membrana, compromettendo così la capacità del mitocondrio di mantenere l'integrità della sua membrana. Questo può portare alla formaizone di pori di transizione della permeabilità mitocondriale, attraverso quali passano anche sostanze intracellulari ed extracellulari, inclusi gli agenti por-apoptotici come il citocromo C. 
+L'accumulo di calcio è particolarmente dannoso perchè contribuisce alla perdita del gradiente elettrico, essenziale per il mantenimento del potenziale di membrana mitocondriale. 
+#### Ruolo dei radicali liberi e della perossidazione lipidica
+I radicali liberi, inclusi i perossidi, contribuiscono all'alterazione del potenziale di membrana attraverso perossidazione lipidica. Questo processo danneggia ulteriormente le membrane cellulari, inclusa quella mitocondriale, contribuendo così a formazione di pori e compromettendo irreversibilmente la funzionalità cellulare
+#### Necrosi irregolata e riperfusione ischemica
+La riperfusione di tessuti ischemici può portare anche a danno necrotico aggiuntivo, perchè l'ossigeno introdotto può causare stress ossidativo e aumentare così l'area necrotica. 
+Alcuni farmaci vengono anche utilizzati epr bloccare questo fenomeno e ridurre allora il rischio di danni necrotici irrversibili durante riperfusione
+#### Conclusione e considerazioni su irreversibilità del danno
+Il danno cellulare irreversibile è caratterizzato da un'alterazione strutturale e funzionale delle cellule, che non possono essere riparate facilmente. L'accumulo di calcio, l'alterazione del potenziale di membrana e l'azione dei radicali liberi contribuiscono a questo processo, che può portare alla morte cellulare. La riperfusione ischemica può aggravare ulteriormente il danno, rappresentando un rischio per l'efficacia del trattamento.
+### Effetti dell'aumento di Calcio sull'integrità cellulare
+#### Ruolo del calcio nell'attivazione degli enzimi
+L'aumento drastico del calcio all'interno del citoplasma attiva diverse vie enzimatiche, tra cui le fosfolipasi e le proteasi. Le fosfolipasi degradano i fosfolipidi, componenti cruciali delle membrane cellulari, mentre le proteasi agiscono sulle proteine di membrana e citoscheletriche, compromettendo la struttura cellulare.
+#### Impatto su citoscheletro e sulla forma cellulare
+L'aumento del calcio influisce sul citoscheletro corticale, responsabile della forma cellulare. Questo può portare alla perdita della forma strutturale della cellula, compromettendo le sue funzioni.
+#### Ruolo delle ATPasi ed endonucleasi
+Le ATPasi e le endonucleasi contribuiscono ulteriormente alla degradazione cellulare. Le ATPasi consumano ATP, aumentando la deplezione energetica, mentre le endonucleasi frammentano la cromatina, un processo associato alla necrosi cellulare.
+#### Attivazione delle caspasi e apoptosi
+L'elevato livello di calcio può anche attivare direttamente le caspasi, enzimi coinvolti nella via apoptotica. In particolare, la caspasi-3, nota come caspasi effettore, svolge un ruolo chiave nell'attivazione dell'apoptosi. Questo fenomeno rappresenta un punto di convergenza tra la via estrinseca e intrinseca dell'apoptosi.
+#### Coinvolgimento del citocromo C nella via intrinseca
+Il rilascio del citocromo C dal coroide del mitocondrio è un evento critico nella via intrinseca dell'apoptosi. Il citocromo C è coinvolto nell'attivazione delle caspasi e nella successiva apoptosi cellulare.
+L'aumento del calcio all'interno della cellula ha effetti devastanti sull'integrità e sulla funzionalità cellulare, attraverso la degradazione dei componenti cellulari e l'attivazione delle vie apoptotiche. Gli sforzi della cellula per mantenere i livelli di calcio sotto controllo riflettono l'importanza di questo ione nella regolazione delle funzioni cellulari e nel mantenimento dell'omeostasi cellulare.

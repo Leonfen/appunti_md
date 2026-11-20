@@ -1,0 +1,1 @@
+NB, in questa lezione è venuto un handicappato 

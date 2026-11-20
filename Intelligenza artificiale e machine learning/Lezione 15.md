@@ -1,0 +1,1 @@
+Non ha fatto assolutamente niente, si sono iniziati i progetti di gruppo

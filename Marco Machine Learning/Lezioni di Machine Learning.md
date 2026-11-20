@@ -1,0 +1,5 @@
+[[Marco Machine Learning/Lezione 1 - Introduzione|Lezione 1 - Introduzione]]
+[[Lezione 2 - Predittori]]
+[[Lezione 3 - Gradiente e PL]]
+[[Lezione 4 - Perceptron]]
+[[Lezione 5 - Tipi di Regressioni]]
