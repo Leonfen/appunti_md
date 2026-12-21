@@ -49,14 +49,14 @@
 
 ## 4. Esame obiettivo e semeiotica palpatoria
 
-|Distretto|Cosa cercare|
-|---|---|
-|**Collo/tiroide**|Gozzo doloroso con febbre → **tiroidite subacuta**; nodulo **fisso**, non mobile alla deglutizione + **adenopatia laterocervicale** → forte sospetto di **cancro**. **Mixedema pretibiale** (può esserci sia in ipertiroidismo con tireotossicosi sia in ipotiroidismo)|
-|**Testicoli**|**Piccoli e duri (small firm testis)** → ipogonadismo **primitivo**; **piccoli e morbidi** → ipogonadismo **centrale**; micropene; dolore scrotale; masse. **Tumori testicolari frequenti tra 18 e 35 anni**, rari sopra i 35 (invito all'autopalpazione ed ecografia)|
-|**Deferenti**|Non palpabili sopra i testicoli → sospetto di **azoospermia da agenesia dei deferenti** (malattia genetica)|
-|**Varicocele**|Varicosità sopra il testicolo (più spesso **sinistro**): **manovra di Valsalva** (naso e bocca chiusi, spinta addominale) con reflusso di sangue nelle vene scrotali; impatta sulla fertilità; la diagnosi certa richiede **ecografia**|
-|**Mammella**|Maschio: **ginecomastia** vs **adiposomastia** (pizzicare l'areola, sentire la ghiandola, ecografia di conferma); tumore della mammella maschile. Donna: **galattorrea**|
-|**Esplorazione rettale**|Pur di pertinenza urologica, l'endocrinologo deve saperla eseguire (prostata)|
+| Distretto                | Cosa cercare                                                                                                                                                                                                                                                            |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Collo/tiroide**        | Gozzo doloroso con febbre → **tiroidite subacuta**; nodulo **fisso**, non mobile alla deglutizione + **adenopatia laterocervicale** → forte sospetto di **cancro**. **Mixedema pretibiale** (può esserci sia in ipertiroidismo con tireotossicosi sia in ipotiroidismo) |
+| **Testicoli**            | **Piccoli e duri (small firm testis)** → ipogonadismo **primitivo**; **piccoli e morbidi** → ipogonadismo **centrale**; micropene; dolore scrotale; masse. **Tumori testicolari frequenti tra 18 e 35 anni**, rari sopra i 35 (invito all'autopalpazione ed ecografia)  |
+| **Deferenti**            | Non palpabili sopra i testicoli → sospetto di **azoospermia da agenesia dei deferenti** (malattia genetica)                                                                                                                                                             |
+| **Varicocele**           | Varicosità sopra il testicolo (più spesso **sinistro**): **manovra di Valsalva** (naso e bocca chiusi, spinta addominale) con reflusso di sangue nelle vene scrotali; impatta sulla fertilità; la diagnosi certa richiede **ecografia**                                 |
+| **Mammella**             | Maschio: **ginecomastia** vs **adiposomastia** (pizzicare l'areola, sentire la ghiandola, ecografia di conferma); tumore della mammella maschile. Donna: **galattorrea**                                                                                                |
+| **Esplorazione rettale** | Pur di pertinenza urologica, l'endocrinologo deve saperla eseguire (prostata)                                                                                                                                                                                           |
 
 ## 5. Segni dermatologici e metabolici
 
@@ -655,13 +655,14 @@ Esame clinico: **pressione arteriosa**, **circonferenza vita e fianchi**, **esam
 
 **Interpretazione:**
 
-|Profilo|Significato|
-|---|---|
-|**LH ↑ + T ↓**|Deficit testicolare **primitivo**|
-|**LH ↓ + T ↓** (con FSH basso)|Patologia **ipotalamo-ipofisaria**|
-|**LH ↑ + T ↑**|**Patologia ipersecretiva ipotalamo-ipofisaria**, **resistenza agli androgeni** o **tumori testicolari secernenti hCG**|
-|**FSH ↑**|In genere **danno delle cellule germinali** (da correlare allo spermiogramma); raramente **tumore ipofisario FSH-secernente**|
-|**FSH basso** (con LH e T bassi)|Patologia ipotalamo-ipofisaria|
+| Profilo                          | Significato                                                                                                                   |
+| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **LH ↑ + T ↓**                   | Deficit testicolare **primitivo**                                                                                             |
+| **LH ↓ + T ↓** (con FSH basso)   | Patologia **ipotalamo-ipofisaria**                                                                                            |
+| **LH ↑ + T ↑**                   | **Patologia ipersecretiva ipotalamo-ipofisaria**, **resistenza agli androgeni** o **tumori testicolari secernenti hCG**       |
+| **FSH ↑**                        | In genere **danno delle cellule germinali** (da correlare allo spermiogramma); raramente **tumore ipofisario FSH-secernente** |
+| **FSH basso** (con LH e T bassi) | Patologia ipotalamo-ipofisaria                                                                                                |
+|                                  |                                                                                                                               |
 
 ### 8.2 Prove dinamiche
 
@@ -1687,7 +1688,7 @@ Sono circa **1/3 delle amenorree primarie** e una percentuale minore delle secon
 
 Sia ipertiroidismo sia ipotiroidismo possono dare dalle **menometrorragie all'amenorrea** (gli ormoni tiroidei influenzano l'interconversione steroidea e la sintesi di SHBG).
 
-||**Ipertiroidismo**|**Ipotiroidismo**|
+| |**Ipertiroidismo**|**Ipotiroidismo**|
 |---|---|---|
 |**SHBG**|**Marcato ↑**|**↓**|
 |**MCR**|↓ di DHT, T, E2 (ad alta affinità per le proteine di trasporto); poco influenzata quella di DHEA, Δ4-A, E1|↑ MCR del T; ↓ di E2 e Δ4-A, con ↑ interconversione di quest'ultimo in T|
@@ -1902,17 +1903,18 @@ Eziopatogenesi **ignota, multifattoriale** (manuale); Lezione 21: PCOS come **ri
 - Valutazione metabolica: glicemia, insulina, lipidi, ± OGTT.
 
 ### 6.4 Esami richiesti nell'oligo-amenorrea (Lezioni 10, 15, 24)
+ezione 15).
 
-|Esame|Significato|
-|---|---|
-|**PRL**|↑ nel **30%** delle PCOS (Lezione 10); escludere iperprolattinemia|
-|**LH, FSH**|LH isolatamente ↑ con rapporto **invertito**|
-|**17-β-estradiolo**|Utile per diagnosi differenziale con CAH (come riportato)|
-|**Profilo tiroideo**|L'ipotiroidismo ↑ **TRH** → altera ciclo e ormoni sessuali|
-|**T totale, SHBG, albumina**|Il T libero **diretto non è affidabile**: lo si **calcola** con formula (Lezione 24)|
-|**17-OHP, DHEA-S, Δ4-A**|Origine ovarica vs surrenalica; androgeni dosati in **fase follicolare precoce** (Lezione 24); a 21° giorno interessa solo il progesterone|
-|**Glicemia, insulina, HOMA**|Insulino-resistenza|
-|**Ecografia pelvica**|Criteri di Rotterdam|
+| Esame                        | Significato                                                                                                                                |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **PRL**                      | ↑ nel **30%** delle PCOS (Lezione 10); escludere iperprolattinemia                                                                         |
+| **LH, FSH**                  | LH isolatamente ↑ con rapporto **invertito**                                                                                               |
+| **17-β-estradiolo**          | Utile per diagnosi differenziale con CAH (come riportato)                                                                                  |
+| **Profilo tiroideo**         | L'ipotiroidismo ↑ **TRH** → altera ciclo e ormoni sessuali                                                                                 |
+| **T totale, SHBG, albumina** | Il T libero **diretto non è affidabile**: lo si **calcola** con formula (Lezione 24)                                                       |
+| **17-OHP, DHEA-S, Δ4-A**     | Origine ovarica vs surrenalica; androgeni dosati in **fase follicolare precoce** (Lezione 24); a 21° giorno interessa solo il progesterone |
+| **Glicemia, insulina, HOMA** | Insulino-resistenza                                                                                                                        |
+| **Ecografia pelvica**        | Criteri di Rotterdam                                                                                                                       |
 
 ### 6.5 Diagnosi differenziale e «campanelli d'allarme»
 
@@ -1948,7 +1950,7 @@ Eziopatogenesi **ignota, multifattoriale** (manuale); Lezione 21: PCOS come **ri
 
 ## 7bis. Irsutismo: integrazioni dal capitolo di manuale («Irsutismo», Ambrosi e Dall'Asta)
 
-> [!info] Definizioni **Irsutismo**: crescita eccessiva di **pelo terminale** in sedi normalmente assenti nel sesso femminile. **Ipertricosi**: aumento di pelo **non androgeno-dipendente** in sedi non tipiche (più spesso cause **congenite, metaboliche o iatrogene**). **Virilismo**: irsutismo + altri segni di **mascolinizzazione** (stempiamento, **calvizie temporale**, **ipertrofia del clitoride**, **voce profonda**, ipertrofia muscolare, aspetto mascolino, acne, alterazioni mestruali fino all'amenorrea), più spesso legato a **malattie gravi (tumori ovarici o surrenalici)**. Androgeni **normali o modicamente alti** nell'irsutismo, **molto elevati** nel virilismo. Soggetti di origine **mediterranea** hanno un certo grado di irsutismo, assente in orientali e neri. **Vello** (pelo sottile, non pigmentato, presente prima della pubertà) vs **pelo terminale** (ruvido, spesso, pigmentato): con androgeni (e/o maggiore conversione T → DHT) il vello si trasforma in pelo terminale nelle sedi androgeno-dipendenti.
+> [!info] Definizioni **Irsutismo**: crescita eccessiva di **pelo terminale** in sedi normalmente assenti nel sesso femminile. **Ipertricosi**: aumento di pelo **non androgeno-dipendente** in sedi non tipiche (più spesso cause **congenite, metaboliche o iatrogene**). **Virilismo**: irsutismo + altri segni di **mascolinizzazione** (stempiamento, **calvizie temporale**, **ipertrofia del clitoride**, **voce profonda**, ipertrofia muscolare, aspetto mascolino, acne, alterazioni mestruali fino all'amenorrea), più spesso legato a **malattie gravi (tumori ovarici o surrenalici)**. Androgeni **normali o modicamente alti** nell'irsutismo, **molto elevati** nel virilismo. Soggetti di origine **mediterranea** hanno un certo grado di irsutismo, assente in orientali e negri. **Vello** (pelo sottile, non pigmentato, presente prima della pubertà) vs **pelo terminale** (ruvido, spesso, pigmentato): con androgeni (e/o maggiore conversione T → DHT) il vello si trasforma in pelo terminale nelle sedi androgeno-dipendenti.
 
 **Eziopatogenesi**: ↑ secrezione androgenica di **ovaio o surrene**; l'**unità pilosebacea** è molto sensibile al **DHT** prodotto localmente dalla **5α-reduttasi** (la sensibilità varia per fattori genetici; ↑ attività 5α-reduttasica in donne irsute con T normale). Nella donna normale il **T** deriva dall'ovaio o dalla conversione periferica del **Δ4-A**; il surrene è fonte principale di **DHEA e DHEA-S** (androgeni deboli). Nell'**irsutismo idiopatico** il **75%** del T circolante è ovarico (spesso origine mista). **T legato a SHBG ~65%**, resto ad albumina, **1-2% libero**: il T libero sarebbe l'indice migliore ma i metodi di routine non sono affidabili.
 
@@ -2008,7 +2010,7 @@ _(Valori della tabella 11.2 letti da OCR: da verificare sul PDF. Confronta con l
 
 ### 8.3 Antiandrogeni
 
-||**Lezione 10 (Mirabelli)**|**Lezione 21 (Aversa)**|**Manuale**|
+| |**Lezione 10 (Mirabelli)**|**Lezione 21 (Aversa)**|**Manuale**|
 |---|---|---|---|
 |**Prima scelta**|**Spironolattone 50-200 mg/die**|**Ciproterone acetato**: più efficace di spironolattone, flutamide, finasteride; **unico on-label**|EE + ciproterone o drospirenone; spironolattone 100 mg|
 |**Seconda scelta**|**Ciproterone acetato 25-100 mg** (giorni 1-10 o 5-15) e **finasteride 2,5-7,5 mg**|–|flutamide 62,5-125 mg|
@@ -2056,7 +2058,7 @@ _(Valori della tabella 11.2 letti da OCR: da verificare sul PDF. Confronta con l
 
 ### 9.2 Lezione 21 (Aversa): due casi
 
-||**Caso 1**|**Caso 2**|
+| |**Caso 1**|**Caso 2**|
 |---|---|---|
 |Paziente|**28 anni**, 1,62 m, 70 kg («BMI normale» secondo la sbobina; il calcolo darebbe ≈ 26,7), menarca 14 anni, **oligomenorrea** mai trattata, una gravidanza pregressa|Obesa **BMI 30**, **vita 98 cm**, **acanthosis nigricans**, **no irsutismo**, nessuna terapia|
 |Dati|**Lieve acanthosis nigricans**, **irsutismo 23**, **17-OHP 1,3**, **FSH 6,7**, ecografia normale|Glicemia > 99, colesterolo lievemente ↑, TG normali (**no sindrome metabolica**), **T 0,80** (norma 0,70 ng/ml), **17-OHP 1,1** (limite); eco addome: **steatosi lieve**; ecografia ovarica: **ovaie ingrandite, 7-8 aree cistiche per lato**|

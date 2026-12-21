@@ -1234,12 +1234,12 @@ Guardare e **palpare**: **ipotrofia** (riduzione) o **atrofia** (scomparsa) → 
 
 ### 4.1 Ipertono spastico vs plastico
 
-| |**Spastico**|**Plastico**|
-|---|---|---|
-|**Via danneggiata**|**Piramidale**|**Extrapiramidale** (nuclei della base)|
-|**Fenomeno**|**Coltello a serramanico**: forte resistenza iniziale, poi **scatto** e cedimento improvviso|**Ruota dentata** (piccoli scatti, "dentelli") o **tubo di piombo** (resistenza uniforme)|
-|**Muscoli**|**Antigravitari**: flessori arti superiori, estensori arti inferiori|**Flessori ed estensori indifferentemente**|
-|**Esempio**|**Emiplegia spastica** (braccio flesso, gamba estesa), **andatura falciante**, paraparesi spastica|**Malattia di Parkinson** e parkinsonismi|
+|                     | **Spastico**                                                                                       | **Plastico**                                                                              |
+| ------------------- | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| **Via danneggiata** | **Piramidale**                                                                                     | **Extrapiramidale** (nuclei della base)                                                   |
+| **Fenomeno**        | **Coltello a serramanico**: forte resistenza iniziale, poi **scatto** e cedimento improvviso       | **Ruota dentata** (piccoli scatti, "dentelli") o **tubo di piombo** (resistenza uniforme) |
+| **Muscoli**         | **Antigravitari**: flessori arti superiori, estensori arti inferiori                               | **Flessori ed estensori indifferentemente**                                               |
+| **Esempio**         | **Emiplegia spastica** (braccio flesso, gamba estesa), **andatura falciante**, paraparesi spastica | **Malattia di Parkinson** e parkinsonismi                                                 |
 
 ---
 

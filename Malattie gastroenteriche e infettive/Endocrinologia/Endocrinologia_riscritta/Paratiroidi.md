@@ -82,11 +82,12 @@ _[Lezione]_ Il calcio rappresenta l'**1,5–2% del peso corporeo**. Oltre il **9
 
 **Distribuzione plasmatica di Ca, P e Mg** _[Libro, Tab. 4.3]_
 
-|Calcio (mg/dl)|Fosforo (mg/dl)|Magnesio (mg/dl)|
-|---|---|---|---|
-|Legato alle proteine|4,1–4,8 (46%)|0,3–0,6 (13%)|0,5–0,9 (29%)|
-|Filtrabile: ionizzato|4,0–4,6 (45%)|1,3–2,4 (52%)|1,1–1,9 (63%)|
-|Filtrabile: complessato|0,8–1,0 (9%)|0,9–1,5 (35%)|0,1–0,2 (8%)|
+| Calcio (mg/dl)          | Fosforo (mg/dl) | Magnesio (mg/dl) |               |
+| ----------------------- | --------------- | ---------------- | ------------- |
+| Legato alle proteine    | 4,1–4,8 (46%)   | 0,3–0,6 (13%)    | 0,5–0,9 (29%) |
+| Filtrabile: ionizzato   | 4,0–4,6 (45%)   | 1,3–2,4 (52%)    | 1,1–1,9 (63%) |
+| Filtrabile: complessato | 0,8–1,0 (9%)    | 0,9–1,5 (35%)    | 0,1–0,2 (8%)  |
+|                         |                 |                  |               |
 
 **Calcio ionizzato e calcio totale.** Il mantenimento di una normale concentrazione plasmatica di Ca²⁺ è il **punto focale** della regolazione del metabolismo minerale. Il Ca²⁺ può essere misurato **direttamente** con metodi elettrochimici oppure valutato **indirettamente** sottraendo al Ca totale la quota legata alle proteine:
 
